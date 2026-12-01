@@ -897,8 +897,8 @@ body.guest .topbar { padding-top: 14px; }
   body.nav-open .sidebar { transform: translateX(0); }
   body.nav-open .scrim { display: block; position: fixed; inset: 0; z-index: 30; background: rgba(4, 5, 8, .6); backdrop-filter: blur(2px); }
   .topbar { padding: 14px 16px 8px; align-items: center; }
-  .np-actions { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; scrollbar-width: none; }
-  .np-actions::-webkit-scrollbar { display: none; }
+  .np-actions { flex-wrap: wrap; overflow: visible; max-width: 100%; gap: 6px; }
+  .np-actions .btn { padding: 7px 11px; font-size: 12.5px; }
   .np-meta { min-width: 0; }
   .stage { padding: 0 16px 4px; }
   .transport { margin: 6px 12px 12px; flex-wrap: wrap; gap: 8px; border-radius: 18px; }
@@ -917,4 +917,16 @@ body.guest .topbar { padding-top: 14px; }
     border-left: 0;
     box-shadow: -24px 0 60px rgba(0, 0, 0, .5);
   }
+}
+
+@media (max-width: 620px) {
+  /* Di HP kecil: kontrol ukuran huruf diprioritaskan keluar dari header
+     supaya tombol Video/AI/Sesi tidak saling tumpang tindih. */
+  .np-actions .group { display: none; }
+  /* Toast jangan menimpa transport yang tinggi di HP. */
+  .toast { bottom: 196px; }
+  /* Transport: jangan sampai tombol Lirik/Antrean/Chord terpotong. */
+  .transport .btn { padding: 7px 10px; font-size: 12px; }
+  .transport .follow { display: none; }
+  .t-right { flex-wrap: wrap; justify-content: flex-end; }
 }

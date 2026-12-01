@@ -951,7 +951,9 @@ function applyVideoLayout() {
   els.lyricsView.classList.toggle('with-video', open);
   els.videoBtn.hidden = !isYoutube;
   els.videoBtn.setAttribute('aria-pressed', String(open));
-  els.videoBtn.textContent = open ? 'Sembunyikan video' : 'Tampilkan video';
+  const videoLabel = isMobile() ? 'Video' : open ? 'Sembunyikan video' : 'Tampilkan video';
+  els.videoBtn.textContent = videoLabel;
+  els.videoBtn.title = open ? 'Sembunyikan video' : 'Tampilkan video';
 }
 
 function resetTransportBar() {
@@ -1598,7 +1600,12 @@ function updateSessionUi() {
   els.sessionHost.hidden = mode !== 'host';
   els.sessionGuest.hidden = mode !== 'guest';
   els.sessionBtn.classList.toggle('live', !!mode);
-  els.sessionBtnText.textContent = mode === 'host' ? `Sesi ${session.room}` : mode === 'guest' ? `Pendengar ${session.room}` : 'Sesi';
+  const mobileSession = isMobile();
+  els.sessionBtnText.textContent = mode === 'host'
+    ? (mobileSession ? 'Sesi' : `Sesi ${session.room}`)
+    : mode === 'guest'
+      ? (mobileSession ? 'Pendengar' : `Pendengar ${session.room}`)
+      : 'Sesi';
   if (mode === 'host') els.roomCode.textContent = session.room;
   if (mode === 'guest') els.guestCode.textContent = session.room;
   els.backBtn.hidden = mode === 'guest' || state.view !== 'lyrics';
@@ -2283,7 +2290,7 @@ async function init() {
   applyFontScale();
   document.body.classList.toggle('sidebar-collapsed', localStorage.getItem(SIDEBAR_KEY) === '0');
   updateSidebarToggleUi();
-  window.addEventListener('resize', updateSidebarToggleUi, { passive: true });
+  window.addEventListener('resize', () => { updateSidebarToggleUi(); applyVideoLayout(); }, { passive: true });
   sync.raf = requestAnimationFrame(loop);
   loadChords();
   try {
