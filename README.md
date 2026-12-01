@@ -7,13 +7,13 @@ Band: **Colorcode**, **Eleventwelfth**, **Beijing Connection**, **Enjoy Drink**.
 ## Fitur
 
 - **Home**: klik logo KALAHANIFY → daftar band (foto square) + panel kode sesi "Add friend to listen" di paling atas.
-- **Sidebar per band**: foto band square + nama. Klik band → dropdown album; klik album → halaman band (foto besar + album) dengan dropdown lagu. Sidebar bisa ditutup/dibuka (tombol ☰ / chevron di pinggir, tersimpan di localStorage).
+- **Sidebar per band**: foto band square + nama. Klik band → dropdown album; klik album → halaman band (foto besar + album) dengan dropdown lagu. Sidebar bisa ditutup/dibuka (tombol ☰, tersimpan di localStorage).
 - **Dinamis**: backdrop blur foto band aktif + gradient bergerak, judul tab mengikuti lagu (`▶ Judul · Band`).
 - **Lirik gaya Spotify**: baris aktif glow + animasi gelombang per kata, auto-scroll center, fade atas/bawah, background aurora.
 - **Video on/off**: tombol *Tampilkan/Sembunyikan video* (YouTube). Saat tampil, video & lirik berdampingan (flex). Saat disembunyikan, lirik center penuh dan lebih besar.
 - **Transport sticky di bawah**: judul lagu + nama band di atas bar, shuffle, prev/next, play/pause, **−5s/+5s**, seek bar, volume, antrean, follow lirik.
 - **Antrean**: panel kanan yang mendorong lirik menyempit (bukan overlay). Membuka antrean otomatis menutup video. Device utama bisa lompat/hapus lagu, semua device bisa menambah (`+` di lagu atau klik lagu dari pendengar). Kalau antrean habis saat skip/track selesai, device utama otomatis memutar lagu acak dari katalog.
-- **Chord**: tombol Chord di transport aktif hanya kalau track punya chord sheet. Panel chord ikut menyorot baris lirik yang sedang aktif, chip menampilkan chord terakhir yang berlaku. Data dari Ultimate Guitar (`data/chords.json`).
+- **Chord**: tombol Chord di transport aktif kalau track punya chord sheet; kalau tidak ada, tombolnya berwarna merah (disabled). Panel chord ikut menyorot baris lirik yang sedang aktif, chip menampilkan chord terakhir yang berlaku. Data dari Ultimate Guitar (`data/chords.json`).
 - **AI**: tombol AI membuka asisten chat dengan konteks lagu aktif + lirik + katalog. Butuh API key Gemini **gratis** (tombol setup di panel; key disimpan hanya di localStorage browser). Prompt cepat: arti lagu, rekomendasi sesi, terjemahan lirik, lagu yang ada chord-nya. Track yang disebut AI jadi chip aksi: host bisa langsung memutar, pendengar hanya menambah ke antrean.
 - **Offset lirik**: tombol `− offset +` di header buat menggeser timing per lagu (tersimpan di localStorage). Berguna kalau LRCLIB beda versi dengan video.
 - **Autoplay & shuffle** di panel antrean/transport.
@@ -55,7 +55,7 @@ Sesi tetap jalan tanpa server sendiri. AI memakai Google Gemini; buat API key gr
 
 - **Metadata**: riset rilis resmi (Bandcamp, Spotify/Apple Music, MusicBrainz, Deezer, Discogs) — `data/research/*.json`.
 - **Lirik**: [LRCLIB](https://lrclib.net) on-demand, cache localStorage.
-- **Chord**: Ultimate Guitar (halaman publik) via `tools/resolve-chords.mjs`; hanya 5 dari 114 track punya chord sheet, sisanya tombol Chord otomatis disabled.
+- **Chord**: Ultimate Guitar (halaman publik) via `tools/resolve-chords.mjs`; hanya 5 dari 114 track punya chord sheet, sisanya tombol Chord merah/disabled.
 - **Audio**: embed resmi YouTube (111 dari 114 track unik) + Bandcamp (3 track). Pemetaan `data/media.json`; tidak ada file audio di repo.
 - **Foto band**: artwork artist Spotify (disimpan di `assets/bands/`).
 - **Chord**: 5/114 track (COLORCODE Sway/Merra, eleventwelfth bookstore, Enjoy Drink Rachel ×2) — coverage lengkap dari yang tersedia publik.
