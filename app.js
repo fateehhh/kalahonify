@@ -5,10 +5,10 @@
  * - Sesi: MQTT publik (broker.emqx.io) tanpa akun
  */
 
-import { askAI, findCatalogTracks } from './ai.js';
 
 const LRCLIB_BASE = 'https://lrclib.net';
 const CACHE_PREFIX = 'lrc:v1:';
+const SYNC_CHECK_TTL = 6 * 24 * 60 * 60 * 1000;   // cek ulang lirik tanpa timing 6 hari sekali
 const SCALE_KEY = 'lrc:fontScale';
 const MIN_SCALE = 0.7;
 const MAX_SCALE = 1.8;
@@ -17,8 +17,6 @@ const MQTT_CDN = 'https://cdn.jsdelivr.net/npm/mqtt@5.10.4/dist/mqtt.esm.js';
 const BAND_PHOTO = (slug) => `assets/bands/${slug}.jpg`;
 const CHORDS_URL = 'data/chords.json';
 const SIDEBAR_KEY = 'kalah:sidebar';
-const AI_KEY_STORE = 'kalah:geminiKey';
-const AI_KEY_MESSAGES = { empty: 'API key belum diisi.', invalid: 'API key tidak valid' };
 const MOBILE_QUERY = '(max-width: 880px)';
 
 const state = {
@@ -39,7 +37,6 @@ const state = {
   autoplay: localStorage.getItem('kalah:autoplay') !== '0',
   shuffle: localStorage.getItem('kalah:shuffle') === '1',
   resumePlay: false,
-  ai: { messages: [], busy: false, key: localStorage.getItem(AI_KEY_STORE) || '', keyError: '' },
 };
 
 const $ = (id) => document.getElementById(id);
@@ -72,8 +69,6 @@ const els = {
   hostBtn: $('hostBtn'), joinBtn: $('joinBtn'), roomInput: $('roomInput'), sessionError: $('sessionError'),
   roomCode: $('roomCode'), guestCode: $('guestCode'), hostStatus: $('hostStatus'), guestStatus: $('guestStatus'),
   copyLinkBtn: $('copyLinkBtn'), endSessionBtn: $('endSessionBtn'), leaveSessionBtn: $('leaveSessionBtn'),
-  aiBtn: $('aiBtn'), aiPanel: $('aiPanel'), aiClose: $('aiClose'), aiChips: $('aiChips'), aiKeyBtn: $('aiKeyBtn'),
-  aiMessages: $('aiMessages'), aiForm: $('aiForm'), aiInput: $('aiInput'), aiSend: $('aiSend'),
 };
 
 /* ------------------------------------------------------------------ utils */
@@ -207,12 +202,17 @@ function pickBest(records, bandName, track) {
   for (const r of records || []) {
     if (!r.plainLyrics && !r.syncedLyrics && !r.instrumental) continue;
     let score = 0;
-    if (norm(r.artistName) === wantedArtist) score += 6;
-    else if (norm(r.artistName).includes(wantedArtist)) score += 3;
+    const artistNorm = norm(r.artistName);
+    const artistMatch = artistNorm === wantedArtist || artistNorm.includes(wantedArtist);
+    if (artistNorm === wantedArtist) score += 6;
+    else if (artistNorm.includes(wantedArtist)) score += 3;
     const rt = norm(r.trackName);
     if (rt === wantedTrack) score += 6;
     else if (rt.includes(wantedTrack) || wantedTrack.includes(rt)) score += 2;
-    if (r.syncedLyrics) score += 2;
+    // LRCLIB sering punya beberapa record untuk satu lagu (upload komunitas).
+    // Utamakan yang punya timing supaya lirik bisa follow, tapi jangan sampai
+    // record synced milik artis lain mengalahkan record plain yang tepat.
+    if (r.syncedLyrics) score += artistMatch ? 8 : 2;
     if (r.plainLyrics) score += 1;
     const dur = Number(r.duration) || 0;
     if (dur >= 45) score += 1;
@@ -231,7 +231,14 @@ async function fetchLyrics(band, track) {
   const cacheKey = CACHE_PREFIX + band.slug + '|' + norm(track.title);
   const cached = localStorage.getItem(cacheKey);
   if (cached) {
-    try { return { ...JSON.parse(cached), fromCache: true }; } catch { /* entry rusak */ }
+    try {
+      const rec = JSON.parse(cached);
+      // Cache plain hanya dipakai kalau sudah dicek beberapa hari lalu.
+      if (rec.syncedLyrics || rec.instrumental) return { ...rec, fromCache: true };
+      if (rec.syncCheckedAt && Date.now() - rec.syncCheckedAt < SYNC_CHECK_TTL) {
+        return { ...rec, fromCache: true };
+      }
+    } catch { /* entry rusak */ }
   }
 
   let record = null;
@@ -244,11 +251,19 @@ async function fetchLyrics(band, track) {
       duration: track.duration || undefined,
     }));
   }
-  if (!record) {
-    const list = await lrclibGet('/api/search?' + qs({ track_name: track.title, artist_name: band.name }));
-    record = pickBest(list, band.name, track);
+
+  // Kalau record yang didapat belum punya timing, cari record synced lain
+  // (contoh: "(Stay Here) For a While" punya record synced dari upload komunitas).
+  if (!record?.syncedLyrics && !record?.instrumental) {
+    try {
+      const list = await lrclibGet('/api/search?' + qs({ track_name: track.title, artist_name: band.name }));
+      const best = pickBest([...(record ? [record] : []), ...(list || [])], band.name, track);
+      if (best) record = best;
+    } catch { /* pakai record yang ada */ }
   }
+
   if (record) {
+    record.syncCheckedAt = Date.now();
     try { localStorage.setItem(cacheKey, JSON.stringify(record)); } catch { /* quota */ }
   }
   return record;
@@ -465,7 +480,6 @@ function showHome() {
   updateDocTitle();
   toggleQueue(false);
   toggleChords(false);
-  toggleAi(false);
   renderHome();
   renderSidebar();
   updateSessionUi();
@@ -1342,7 +1356,6 @@ function toggleChords(open = els.chordPanel.hidden) {
     applyVideoLayout();
   }
   if (open && !els.queuePanel.hidden) toggleQueue(false);
-  if (open && !els.aiPanel.hidden) toggleAi(false);
   els.chordPanel.hidden = !open;
   if (open) {
     renderChordPanel();
@@ -1698,6 +1711,22 @@ function applyFontScale() {
   localStorage.setItem(SCALE_KEY, String(state.fontScale));
 }
 
+/** Perkiraan timing untuk lirik tanpa LRC resmi (auto-sync estimasi). */
+function estimateLineTimings(lines, duration) {
+  const timed = lines.filter((l) => l.text.trim());
+  if (timed.length < 2 || !duration) return null;
+  const weights = timed.map((l) => Math.max(8, Math.min(80, l.text.trim().length)));
+  const total = weights.reduce((a, b) => a + b, 0);
+  const start = Math.min(6, duration * 0.025);
+  const end = Math.max(start + 1, duration * 0.97);
+  let acc = 0;
+  timed.forEach((line, i) => {
+    line.t = start + ((end - start) * acc) / total;
+    acc += weights[i];
+  });
+  return lines;
+}
+
 async function renderLyrics() {
   const cur = state.current;
   if (!cur) return;
@@ -1755,16 +1784,27 @@ async function renderLyrics() {
   if (record.instrumental || (!record.plainLyrics && !record.syncedLyrics)) {
     showStatus('Track instrumental — tidak ada lirik.');
     els.body.classList.add('instrumental');
-    els.body.innerHTML = '<p>🎸 instrumental</p>';
+    els.body.innerHTML = '<p>instrumental</p>';
     return;
   }
 
   const lrc = record.syncedLyrics ? parseLrc(record.syncedLyrics) : [];
   const plain = (record.plainLyrics || '').split('\n').map((text) => ({ t: null, text }));
   const useLrc = lrc.length > 1;
-  renderLines(useLrc ? lrc : plain);
+  let lines = useLrc ? lrc : plain;
+  let estimated = false;
+  if (!useLrc && track.duration && plain.length > 1) {
+    const est = estimateLineTimings(plain.map((l) => ({ ...l })), track.duration);
+    if (est) { lines = est; estimated = true; }
+  }
+  renderLines(lines);
+  cur.estimated = estimated;
 
-  showStatus('');
+  if (estimated) {
+    showStatus('Auto-sync estimasi — belum ada timing resmi. Geser offset kalau meleset.');
+  } else {
+    showStatus('');
+  }
   if (sync.nodes.length) scrollToActive(Math.max(0, indexForTime((liveTime() ?? 0) + getOffset())), false);
 }
 
@@ -1782,281 +1822,9 @@ function toggleQueue(open = els.queuePanel.hidden) {
     applyVideoLayout();
   }
   if (open && !els.chordPanel.hidden) toggleChords(false);
-  if (open && !els.aiPanel.hidden) toggleAi(false);
   els.queuePanel.hidden = !open;
   updateQueuePanel();
   if (open) renderQueue();
-}
-
-/* ------------------------------------------------------------------- ai */
-
-/** Katalog unik [{band, title}] untuk prompt & pencocokan balasan. */
-function aiCatalog() {
-  const seen = new Set();
-  const out = [];
-  for (const e of allTracks()) {
-    const key = `${e.band.name}|${e.track.title}`;
-    if (seen.has(key)) continue;
-    seen.add(key);
-    out.push({ band: e.band.name, title: e.track.title });
-  }
-  return out;
-}
-
-/** Konteks yang dikirim bareng tiap pesan ke ai.js. */
-function aiContext() {
-  const cur = state.current;
-  const lines = sync.lines;
-  let activeLine = '';
-  let lyrics = [];
-  if (lines.length) {
-    let i = sync.active;
-    if (i < 0) i = indexForTime((liveTime() ?? 0) + getOffset());
-    if (i < 0) i = 0;
-    activeLine = lines[i]?.text || '';
-    const from = Math.max(0, i - 4);
-    const to = Math.min(lines.length, i + 5);
-    lyrics = lines.slice(from, to).map((l) => l.text).filter((t) => t && t.trim());
-  }
-  const guest = session.mode === 'guest';
-  const items = guest ? (session.queue || []) : state.queue;
-  const qIndex = guest ? (session.queueIndex ?? -1) : state.queueIndex;
-  const queueNext = items.slice(qIndex + 1, qIndex + 4).map((e) => e.track.title);
-  return {
-    role: session.mode || 'host',
-    track: cur ? { band: cur.band.name, title: cur.track.title, album: cur.album.title } : null,
-    activeLine,
-    lyrics,
-    hasChords: !!chordEntryFor(),
-    queueNext,
-    catalog: aiCatalog(),
-  };
-}
-
-/** Balikkan {band, title} dari ai.js ke entry katalog penuh. */
-function entryForAiTrack(t) {
-  if (!t) return null;
-  return allTracks().find((e) => e.band.name === t.band && e.track.title === t.title) || null;
-}
-
-/** Aksi chip: host memutar, tamu hanya menambah ke antrean. */
-function runAiAction(t) {
-  const entry = entryForAiTrack(t);
-  if (!entry) return;
-  if (session.mode === 'guest') {
-    addToQueue(entry);
-    return;
-  }
-  state.queue = [entry];
-  playQueueIndex(0, { autoplay: true });
-}
-
-/** True kalau panel perlu minta key (belum ada atau key bermasalah). */
-function aiNeedsKey() {
-  return !state.ai.key || !!state.ai.keyError;
-}
-
-const aiKeyFromStorage = () => (localStorage.getItem(AI_KEY_STORE) || '').trim();
-
-/** Ada pesan user yang belum dibalas — mis. dikirim sebelum key disimpan. */
-function aiAwaitingReply() {
-  const last = state.ai.messages[state.ai.messages.length - 1];
-  return !!last && last.role === 'user';
-}
-
-function saveAiKey(raw) {
-  const key = (raw || '').trim();
-  if (!key) {
-    state.ai.keyError = 'empty';
-    renderAiMessages({ focusKey: true });
-    return;
-  }
-  try {
-    localStorage.setItem(AI_KEY_STORE, key);
-  } catch {
-    /* localStorage diblokir: key tetap dipakai dari memori sesi ini. */
-  }
-  state.ai.key = key;
-  state.ai.keyError = '';
-  renderAiMessages();
-  if (aiAwaitingReply() && !state.ai.busy) runAiRequest();
-}
-
-function clearAiKey() {
-  if (state.ai.busy) return;
-  try {
-    localStorage.removeItem(AI_KEY_STORE);
-  } catch {
-    /* abaikan: yang penting state di memori ikut dikosongkan. */
-  }
-  state.ai.key = '';
-  state.ai.keyError = '';
-  renderAiMessages({ focusKey: true });
-}
-
-/** Kartu setup API key yang tampil di atas riwayat pesan. */
-function buildAiSetupCard() {
-  const card = document.createElement('div');
-  card.className = 'ai-setup';
-
-  const title = document.createElement('h3');
-  title.className = 'ai-setup-title';
-  title.textContent = 'AI butuh API key gratis';
-
-  const text = document.createElement('p');
-  text.className = 'ai-setup-text';
-  text.textContent = 'KALAHANIFY pakai Google Gemini. Tempel API key gratis kamu, lalu AI siap ditanya soal lagu dan sesi.';
-
-  const form = document.createElement('form');
-  form.className = 'ai-setup-form';
-  const input = document.createElement('input');
-  input.type = 'password';
-  input.className = 'ai-setup-input';
-  input.placeholder = 'Tempel API key Gemini';
-  input.autocomplete = 'off';
-  input.spellcheck = false;
-  input.setAttribute('aria-label', 'API key Gemini');
-  const save = document.createElement('button');
-  save.type = 'submit';
-  save.className = 'btn primary';
-  save.textContent = 'Simpan';
-  form.append(input, save);
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    saveAiKey(input.value);
-  });
-
-  const error = document.createElement('p');
-  error.className = 'ai-setup-error';
-  error.setAttribute('role', 'alert');
-  const message = AI_KEY_MESSAGES[state.ai.keyError] || '';
-  error.textContent = message;
-  error.hidden = !message;
-
-  const link = document.createElement('a');
-  link.className = 'ai-setup-link';
-  link.href = 'https://aistudio.google.com/app/apikey';
-  link.target = '_blank';
-  link.rel = 'noopener';
-  link.textContent = 'Dapatkan key gratis di aistudio.google.com/app/apikey';
-
-  const note = document.createElement('p');
-  note.className = 'ai-setup-note';
-  note.textContent = 'Key cuma disimpan di browser ini (localStorage).';
-
-  card.append(title, text, form, error, link, note);
-  return card;
-}
-
-function renderAiMessages({ scroll = true, focusKey = false } = {}) {
-  const box = els.aiMessages;
-  box.innerHTML = '';
-  const guest = session.mode === 'guest';
-  const needsKey = aiNeedsKey();
-  els.aiKeyBtn.hidden = !state.ai.key;
-  for (const m of state.ai.messages) {
-    const wrap = document.createElement('div');
-    wrap.className = `ai-msg ${m.role}${m.error ? ' error' : ''}`;
-    const bubble = document.createElement('div');
-    bubble.className = 'ai-bubble';
-    bubble.textContent = m.content;
-    wrap.append(bubble);
-    if (m.role === 'assistant' && m.tracks && m.tracks.length) {
-      const row = document.createElement('div');
-      row.className = 'ai-actions';
-      for (const t of m.tracks.slice(0, 4)) {
-        const btn = document.createElement('button');
-        btn.type = 'button';
-        btn.className = 'ai-chip action';
-        btn.textContent = `${guest ? 'Tambah' : 'Putar'} ${t.title}`;
-        btn.addEventListener('click', () => runAiAction(t));
-        row.append(btn);
-      }
-      wrap.append(row);
-    }
-    box.append(wrap);
-  }
-  if (needsKey) box.append(buildAiSetupCard());
-  if (state.ai.busy) {
-    const t = document.createElement('div');
-    t.className = 'ai-msg assistant ai-typing';
-    t.innerHTML = '<div class="ai-bubble"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>';
-    box.append(t);
-  }
-  if (scroll) box.scrollTop = box.scrollHeight;
-  if (focusKey && needsKey) box.querySelector('.ai-setup-input')?.focus();
-}
-
-function setAiBusy(busy) {
-  state.ai.busy = busy;
-  els.aiSend.disabled = busy;
-  els.aiInput.disabled = busy;
-  els.aiChips.querySelectorAll('button').forEach((b) => { b.disabled = busy; });
-}
-
-async function sendAi(raw) {
-  const content = (raw ?? '').trim();
-  if (!content || state.ai.busy) return;
-  state.ai.messages.push({ role: 'user', content });
-  els.aiInput.value = '';
-  if (aiNeedsKey()) {
-    // Belum ada key: simpan prompt di riwayat, kirim otomatis setelah key disimpan.
-    renderAiMessages({ focusKey: true });
-    return;
-  }
-  await runAiRequest();
-}
-
-/** Kirim riwayat ke Gemini; prompt yang tertunda ikut terkirim setelah key disimpan. */
-async function runAiRequest() {
-  if (!state.ai.key || state.ai.keyError || state.ai.busy) return;
-  setAiBusy(true);
-  renderAiMessages();
-  try {
-    const context = aiContext();
-    const history = state.ai.messages
-      .filter((m) => !m.error)
-      .map((m) => ({ role: m.role, content: m.content }));
-    const { text } = await askAI({ messages: history, context, apiKey: state.ai.key });
-    const clean = (text || '').trim() || '(AI tidak mengirim balasan)';
-    const tracks = findCatalogTracks(clean, context.catalog);
-    state.ai.messages.push({ role: 'assistant', content: clean, tracks });
-  } catch (err) {
-    const code = err?.code || '';
-    if (code === 'AI_KEY_REQUIRED' || code === 'AI_INVALID_KEY') {
-      if (code === 'AI_KEY_REQUIRED') state.ai.key = aiKeyFromStorage();
-      state.ai.keyError = code === 'AI_INVALID_KEY' ? 'invalid' : '';
-      // Pesan user terakhir tetap menunggu; simpan key baru -> otomatis dikirim.
-    } else {
-      state.ai.messages.push({
-        role: 'assistant',
-        content: err?.message || 'AI sedang sibuk, coba lagi sebentar.',
-        error: true,
-      });
-    }
-  } finally {
-    setAiBusy(false);
-    renderAiMessages({ focusKey: !!state.ai.keyError });
-  }
-}
-
-function toggleAi(open = els.aiPanel.hidden) {
-  if (open === !els.aiPanel.hidden) return;
-  if (open && state.videoOpen) {
-    state.videoOpen = false;
-    sessionStorage.setItem('kalah:video', '0');
-    applyVideoLayout();
-  }
-  if (open) {
-    if (!els.queuePanel.hidden) toggleQueue(false);
-    if (!els.chordPanel.hidden) toggleChords(false);
-  }
-  els.aiPanel.hidden = !open;
-  els.aiBtn.setAttribute('aria-pressed', String(open));
-  if (open) {
-    renderAiMessages({ focusKey: aiNeedsKey() });
-    if (!aiNeedsKey()) els.aiInput.focus();
-  }
 }
 
 function bindTransport() {
@@ -2091,7 +1859,7 @@ function bindTransport() {
     if (player.mode !== 'youtube' || !player.ytReady) return;
     player.muted = !player.muted;
     if (player.muted) player.yt.mute(); else player.yt.unMute();
-    els.muteBtn.textContent = player.muted ? '🔇' : '♫';
+    els.muteBtn.textContent = player.muted ? 'Suara' : 'Bisu';
   });
 
   els.volume.addEventListener('input', () => {
@@ -2101,7 +1869,7 @@ function bindTransport() {
       if (player.volume > 0 && player.muted) {
         player.muted = false;
         player.yt.unMute();
-        els.muteBtn.textContent = '♫';
+        els.muteBtn.textContent = 'Bisu';
       }
     }
   });
@@ -2162,16 +1930,6 @@ function bindTransport() {
   els.chordClose.addEventListener('click', () => toggleChords(false));
   els.chordBody.addEventListener('wheel', pauseFollowTemporarily, { passive: true });
   els.chordBody.addEventListener('touchstart', pauseFollowTemporarily, { passive: true });
-  els.aiBtn.addEventListener('click', () => toggleAi());
-  els.aiClose.addEventListener('click', () => toggleAi(false));
-  els.aiKeyBtn.addEventListener('click', () => clearAiKey());
-  els.aiChips.querySelectorAll('button').forEach((b) => {
-    b.addEventListener('click', () => sendAi(b.textContent));
-  });
-  els.aiForm.addEventListener('submit', (e) => {
-    e.preventDefault();
-    sendAi(els.aiInput.value);
-  });
   els.autoplayToggle.addEventListener('change', () => {
     if (session.mode === 'guest') return;
     state.autoplay = els.autoplayToggle.checked;
@@ -2297,8 +2055,7 @@ function bindEvents() {
     const typing = /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName || '');
     if (e.key === '/' && !typing) { e.preventDefault(); els.search.focus(); return; }
     if (e.key === 'Escape') {
-      if (!els.aiPanel.hidden) toggleAi(false);
-      else if (typing) els.search.blur();
+      if (typing) els.search.blur();
       else if (!els.chordPanel.hidden) toggleChords(false);
       else if (!els.queuePanel.hidden) toggleQueue(false);
       else closeNav();

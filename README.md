@@ -1,4 +1,4 @@
-# KALAHANIFY 🎤
+# KALAHANIFY
 
 Satu device keluarin suara, device lain ikut lirik & nimbrung antrean. Tanpa login, tanpa backend.
 
@@ -14,7 +14,6 @@ Band: **Colorcode**, **Eleventwelfth**, **Beijing Connection**, **Enjoy Drink**.
 - **Transport sticky di bawah**: judul lagu + nama band di atas bar, shuffle, prev/next, play/pause, **−5s/+5s**, seek bar, volume, antrean, follow lirik.
 - **Antrean**: panel kanan yang mendorong lirik menyempit (bukan overlay). Membuka antrean otomatis menutup video. Device utama bisa lompat/hapus lagu, semua device bisa menambah (`+` di lagu atau klik lagu dari pendengar). Kalau antrean habis saat skip/track selesai, device utama otomatis memutar lagu acak dari katalog.
 - **Chord**: tombol Chord di transport aktif kalau track punya chord sheet; kalau tidak ada, tombolnya berwarna merah (disabled). Panel chord ikut menyorot baris lirik yang sedang aktif, chip menampilkan chord terakhir yang berlaku. Data dari Ultimate Guitar (`data/chords.json`).
-- **AI**: tombol AI membuka asisten chat dengan konteks lagu aktif + lirik + katalog. Butuh API key Gemini **gratis** (tombol setup di panel; key disimpan hanya di localStorage browser). Prompt cepat: arti lagu, rekomendasi sesi, terjemahan lirik, lagu yang ada chord-nya. Track yang disebut AI jadi chip aksi: host bisa langsung memutar, pendengar hanya menambah ke antrean.
 - **Offset lirik**: tombol `− offset +` di header buat menggeser timing per lagu (tersimpan di localStorage). Berguna kalau LRCLIB beda versi dengan video.
 - **Autoplay & shuffle** di panel antrean/transport.
 - **Sesi lintas-device** lewat MQTT publik. Device utama mengatur play/skip/seek; pendengar hanya bisa menambah lagu ke antrean. Saat join, lirik device utama langsung tampil dan mengikuti.
@@ -50,7 +49,7 @@ Tanpa build; upload folder ini apa adanya (termasuk `assets/` dan `data/`).
 - **GitHub Pages** — push repo → Settings → Pages → deploy dari branch root.
 - **Vercel** — import repo di vercel.com/new → framework *Other* → build command kosong → output directory `.` → Deploy (`vercel.json` sudah disetel).
 
-Sesi tetap jalan tanpa server sendiri. AI memakai Google Gemini; buat API key gratis di https://aistudio.google.com/app/apikey lalu tempel di panel AI (disimpan di localStorage). Lirik yang sedang tampil dikirim ke layanan AI saat kamu bertanya.
+Sesi tetap jalan tanpa server sendiri.
 
 ## Sumber data
 
@@ -59,7 +58,6 @@ Sesi tetap jalan tanpa server sendiri. AI memakai Google Gemini; buat API key gr
 - **Chord**: Ultimate Guitar (halaman publik) via `tools/resolve-chords.mjs`; hanya 5 dari 114 track punya chord sheet, sisanya tombol Chord merah/disabled.
 - **Audio**: embed resmi YouTube (111 dari 114 track unik) + Bandcamp (3 track). Pemetaan `data/media.json`; tidak ada file audio di repo.
 - **Foto band**: artwork artist Spotify (disimpan di `assets/bands/`).
-- **Chord**: 5/114 track (COLORCODE Sway/Merra, eleventwelfth bookstore, Enjoy Drink Rachel ×2) — coverage lengkap dari yang tersedia publik.
 - **Icon**: `assets/icon.png`.
 
 ### Cakupan audio
@@ -79,7 +77,6 @@ lyrics-app/
 ├── index.html
 ├── styles.css
 ├── app.js              # band UI, lirik sinkron, player, antrean, sesi MQTT
-├── ai.js               # adaptor AI (Google Gemini) + pencocokan lagu katalog
 ├── assets/
 │   ├── icon.png, favicon.png
 │   └── bands/*.jpg

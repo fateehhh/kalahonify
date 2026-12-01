@@ -56,7 +56,6 @@
             <button id="offsetLabel" class="offset-val" type="button" title="Reset offset">0.0s</button>
             <button id="offsetUp" class="offset-btn" type="button" title="Geser lirik lebih lambat">+</button>
           </div>
-          <button id="aiBtn" class="btn ghost" type="button" aria-pressed="false" title="Tanya AI soal lagu/sesi">AI</button>
           <button id="sessionBtn" class="btn session" type="button">
             <span class="dotlive"></span><span id="sessionBtnText">Sesi</span>
           </button>
@@ -149,25 +148,6 @@
           <div id="chordBody" class="chord-body"></div>
         </aside>
 
-        <aside id="aiPanel" class="ai-panel" hidden aria-label="Asisten AI">
-          <header class="queue-head">
-            <h2>AI · KALAHANIFY</h2>
-            <button id="aiKeyBtn" class="ai-keybtn" type="button" title="Hapus API key dari browser ini" hidden>Ganti key</button>
-            <button id="aiClose" class="iconbtn" type="button" title="Tutup">×</button>
-          </header>
-          <div id="aiChips" class="ai-chips">
-            <button class="ai-chip" type="button">Lagu ini tentang apa?</button>
-            <button class="ai-chip" type="button">Rekomendasi buat sesi</button>
-            <button class="ai-chip" type="button">Terjemahkan lirik aktif</button>
-            <button class="ai-chip" type="button">Pilih 3 lagu yang ada chordnya</button>
-          </div>
-          <div id="aiMessages" class="ai-messages" aria-live="polite"></div>
-          <form id="aiForm" class="ai-form">
-            <input id="aiInput" type="text" placeholder="Tanya soal lagu atau sesi..." autocomplete="off" spellcheck="false" aria-label="Pesan untuk AI" />
-            <button id="aiSend" class="btn primary" type="submit">Kirim</button>
-          </form>
-          <p class="ai-foot">AI oleh Google Gemini · key disimpan di browser ini</p>
-        </aside>
       </section>
 
       <div id="transport" class="transport" hidden>
@@ -202,7 +182,7 @@
           <button id="queueBtn" class="btn ghost" type="button" title="Antrean">Antrean <span id="queueCount" class="count">0</span></button>
           <button id="chordBtn" class="btn ghost" type="button" title="Chord belum tersedia" aria-pressed="false" disabled>Chord</button>
           <div class="volume" id="volumeWrap">
-            <button id="muteBtn" class="iconbtn small" type="button" title="Bisu">♫</button>
+            <button id="muteBtn" class="iconbtn small" type="button" title="Bisu">Bisu</button>
             <input id="volume" class="vol" type="range" min="0" max="100" value="100" aria-label="Volume" />
           </div>
           <button id="followBtn" class="btn ghost follow" type="button" aria-pressed="true" title="Ikuti lirik otomatis">
