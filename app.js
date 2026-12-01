@@ -833,6 +833,38 @@ async function getMqtt() {
   return mqttLibPromise;
 }
 
+const TAB_ID = randomId(8);
+const TAB_CHANNEL_NAME = 'kalahonify:tabs';
+let tabChannel = null;
+try { tabChannel = new BroadcastChannel(TAB_CHANNEL_NAME); } catch { /* browser lama */ }
+
+function announceTab(type) {
+  try { tabChannel?.postMessage({ type, id: TAB_ID, role: session.mode }); } catch { /* ignore */ }
+}
+
+/** Tab lain buka / mulai play: hentikan audio tab ini supaya tidak dobel. */
+function pauseFromOtherTab() {
+  if (session.mode === 'guest') return;   // tab pendengar tidak punya audio
+  const wasYt = player.playing;
+  const wasManual = !!sync.manualStart;
+  if (player.mode === 'youtube' && player.ytReady) {
+    try { player.yt.pauseVideo(); } catch { /* ignore */ }
+  }
+  if (player.mode === 'bandcamp') {
+    try { els.bcPlayer.src = 'about:blank'; } catch { /* ignore */ }
+  }
+  sync.manualStart = 0;
+  paintPlayButton();
+  if (wasYt || wasManual) toast('Audio dijeda — ada tab KALAHANIFY lain');
+}
+
+tabChannel?.addEventListener('message', (event) => {
+  const msg = event.data;
+  if (!msg || msg.id === TAB_ID) return;
+  if (msg.type === 'tab-open' && msg.role !== 'guest') pauseFromOtherTab();
+  else if (msg.type === 'play') pauseFromOtherTab();
+});
+
 const sessionTopic = (room) => `kalahonify/v1/room/${room}`;
 
 let ytApiPromise = null;
@@ -856,6 +888,7 @@ function onYouTubeState(e) {
     player.playing = true;
     player.duration = player.yt.getDuration() || player.duration;
     player.polledAt = 0;
+    announceTab('play');
   } else if (e.data === S.PAUSED || e.data === S.CUED) {
     player.playing = false;
     player.polledTime = player.yt.getCurrentTime?.() || 0;
@@ -1483,16 +1516,19 @@ function applyRemoteState(msg) {
   if (!msg.track) return;
   const key = `${msg.track.bandSlug}|${norm(msg.track.title)}`;
   els.guestStatus.textContent = msg.playing ? 'Lirik mengikuti device utama…' : 'Device utama sedang jeda';
+  const firstState = !session.guestSawTrack;
   const changed = key !== session.trackKey;
   if (changed) {
     session.trackKey = key;
     state.current = entryFromPayload(msg.track);
     state.queueIndex = session.queueIndex;
+    session.guestSawTrack = true;
     updateNowPlaying();
   }
   els.transport.hidden = false;
   updateDocTitle();
-  if (changed && state.view !== 'band') renderLyrics();
+  // State pertama setelah join: langsung tampilkan lirik walau tamu sedang buka band.
+  if (changed && (firstState || state.view !== 'band')) renderLyrics();
   else updateTransportUi();
 }
 
@@ -1529,6 +1565,7 @@ async function openSession(role, room) {
   session.id = clientId;
   session.remote = null;
   session.trackKey = null;
+  session.guestSawTrack = false;
   session.queue = [];
   session.queueIndex = -1;
   session.guests = new Set();
@@ -2314,6 +2351,7 @@ async function init() {
       els.dialog.close();
     } catch { /* biarkan manual */ }
   }
+  announceTab('tab-open');
 }
 
 init();

@@ -17,7 +17,8 @@ Band: **Colorcode**, **Eleventwelfth**, **Beijing Connection**, **Enjoy Drink**.
 - **AI**: tombol AI membuka asisten chat dengan konteks lagu aktif + lirik + katalog. Butuh API key Gemini **gratis** (tombol setup di panel; key disimpan hanya di localStorage browser). Prompt cepat: arti lagu, rekomendasi sesi, terjemahan lirik, lagu yang ada chord-nya. Track yang disebut AI jadi chip aksi: host bisa langsung memutar, pendengar hanya menambah ke antrean.
 - **Offset lirik**: tombol `− offset +` di header buat menggeser timing per lagu (tersimpan di localStorage). Berguna kalau LRCLIB beda versi dengan video.
 - **Autoplay & shuffle** di panel antrean/transport.
-- **Sesi lintas-device** lewat MQTT publik. Device utama mengatur play/skip/seek; pendengar hanya bisa menambah lagu ke antrean.
+- **Sesi lintas-device** lewat MQTT publik. Device utama mengatur play/skip/seek; pendengar hanya bisa menambah lagu ke antrean. Saat join, lirik device utama langsung tampil dan mengikuti.
+- **Satu tab audio**: buka tab KALAHANIFY lain → audio tab sebelumnya otomatis pause (BroadcastChannel), jadi tidak ada lagu dobel.
 - Pencarian lagu, ukuran huruf (`A+`/`A−`), toggle timestamp (`T`).
 - Keyboard: `/` cari, `Space` play/pause, `←/→` lagu, `Esc` keluar.
 
