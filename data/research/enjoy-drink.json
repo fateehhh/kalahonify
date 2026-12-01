@@ -1,0 +1,147 @@
+{
+  "name": "Enjoy Drink",
+  "slug": "enjoy-drink",
+  "sources": [
+    "https://music.apple.com/us/artist/enjoy-drink/1746696765",
+    "https://music.apple.com/us/album/rachel/6767540195",
+    "https://open.spotify.com/artist/72yq9MsalBeEYQGLELvlhE",
+    "https://open.spotify.com/album/27LJq9GFLhSWdoV7A5uVMD",
+    "https://music.amazon.ca/albums/B0GHNKQC4P",
+    "https://www.shazam.com/artist/enjoy-drink/1746696765",
+    "https://www.shazam.com/song/6767540202/favorite-jacket-feat-nick-booth",
+    "https://music.apple.com/us/album/was-it-goodbye-single/1861929245",
+    "https://music.apple.com/us/album/plumeria-vivid-dream-single/6809785488",
+    "https://music.apple.com/us/album/teenage-blue-feat-dev-single/1895320499",
+    "https://music.apple.com/us/album/you-losing-the-star-single/6838321241",
+    "https://music.apple.com/us/album/rachel-orchestral-bumper-single/1873684969",
+    "https://music.apple.com/us/album/yakinkan-single/6767569305",
+    "https://open.spotify.com/album/0AAUKvWIglf5qK8cfZ9pSq",
+    "https://music.apple.com/us/album/khayalan-sehat-single/1872221786",
+    "https://music.apple.com/us/album/berantakan-single/1880439621",
+    "https://music.apple.com/us/album/pemenangmu-single/1870312458",
+    "https://music.apple.com/us/artist/enjoy-drink/1690762568",
+    "https://music.apple.com/us/album/hey-anak-kecil-single/1690893704",
+    "https://music.apple.com/us/album/ambigu-single/1693545478"
+  ],
+  "albums": [
+    {
+      "title": "Berantakan",
+      "year": 2023,
+      "type": "single",
+      "tracks": [
+        { "title": "Berantakan", "duration": 206 }
+      ]
+    },
+    {
+      "title": "Pemenangmu",
+      "year": 2023,
+      "type": "single",
+      "tracks": [
+        { "title": "Pemenangmu", "duration": 179 }
+      ]
+    },
+    {
+      "title": "Hey Anak Kecil",
+      "year": 2023,
+      "type": "single",
+      "tracks": [
+        { "title": "Hey Anak Kecil", "duration": 233 }
+      ]
+    },
+    {
+      "title": "Khayalan Sehat",
+      "year": 2023,
+      "type": "single",
+      "tracks": [
+        { "title": "Khayalan Sehat", "duration": 220 }
+      ]
+    },
+    {
+      "title": "Ambigu",
+      "year": 2023,
+      "type": "single",
+      "tracks": [
+        { "title": "Ambigu", "duration": 208 }
+      ]
+    },
+    {
+      "title": "Yakinkan",
+      "year": 2024,
+      "type": "single",
+      "tracks": [
+        { "title": "Yakinkan", "duration": 218 }
+      ]
+    },
+    {
+      "title": "Hati Yang Tegar",
+      "year": 2024,
+      "type": "single",
+      "tracks": [
+        { "title": "Hati Yang Tegar", "duration": null }
+      ]
+    },
+    {
+      "title": "Rachel (feat. Yansoy)",
+      "year": 2024,
+      "type": "single",
+      "tracks": [
+        { "title": "Rachel (feat. Yansoy)", "duration": 266 }
+      ]
+    },
+    {
+      "title": "Rachel (Orchestral Bumper)",
+      "year": 2024,
+      "type": "single",
+      "tracks": [
+        { "title": "Rachel (Orchestral Bumper)", "duration": 85 }
+      ]
+    },
+    {
+      "title": "was it goodbye?",
+      "year": 2025,
+      "type": "single",
+      "tracks": [
+        { "title": "was it goodbye?", "duration": 253 }
+      ]
+    },
+    {
+      "title": "Rachel",
+      "year": 2025,
+      "type": "album",
+      "tracks": [
+        { "title": "pearls", "duration": 101 },
+        { "title": "mariana's fall", "duration": 193 },
+        { "title": "7", "duration": 174 },
+        { "title": "favorite jacket (feat. Nick Booth)", "duration": 227 },
+        { "title": "was it goodbye?", "duration": 253 },
+        { "title": "Rachel (feat. Yansoy)", "duration": 266 },
+        { "title": "liminal", "duration": 106 }
+      ]
+    },
+    {
+      "title": "Plumeria / Vivid Dream",
+      "year": 2025,
+      "type": "single",
+      "tracks": [
+        { "title": "Plumeria", "duration": 208 },
+        { "title": "Vivid Dream", "duration": 276 }
+      ]
+    },
+    {
+      "title": "teenage blue (feat. Dev)",
+      "year": 2026,
+      "type": "single",
+      "tracks": [
+        { "title": "teenage blue (feat. Dev)", "duration": 317 }
+      ]
+    },
+    {
+      "title": "you losing the star",
+      "year": 2026,
+      "type": "single",
+      "tracks": [
+        { "title": "you losing the star", "duration": 270 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "name": "eleventwelfth",
+  "slug": "eleventwelfth",
+  "sources": [
+    "https://eleventwelfth.bandcamp.com/music",
+    "https://eleventwelfth.bandcamp.com/album/eleventwelfth",
+    "https://music.apple.com/id/album/out-of-nowhere-ep/1664672785",
+    "https://musicbrainz.org/release/15bd2726-cbe0-46a5-ac2d-5c1892fd468b",
+    "https://eleventwelfth.bandcamp.com/album/everything-after",
+    "https://eleventwelfth.bandcamp.com/album/similar",
+    "https://eleventwelfth.bandcamp.com/album/different",
+    "https://musicbrainz.org/artist/435f132f-d93b-4012-97aa-53221473e20a",
+    "https://musicbrainz.org/ws/2/release?artist=435f132f-d93b-4012-97aa-53221473e20a&limit=100&fmt=json&inc=recordings",
+    "https://music.apple.com/id/artist/eleventwelfth/1207397582",
+    "https://music.apple.com/id/album/eleventwelfth/1664673013",
+    "https://music.apple.com/id/album/11/6779024054",
+    "https://music.apple.com/id/album/similar/1676635345",
+    "https://music.apple.com/id/album/out-of-nowhere-ep/1664672785",
+    "https://music.apple.com/id/album/different/1854988561",
+    "https://music.apple.com/id/album/act-i-through-ebb-and-flow-rises-single/6828965376",
+    "https://music.apple.com/id/album/act-iii-arises-up-from-the-edge-single/6835721404",
+    "https://open.spotify.com/artist/2obLLc4blv37GYbFwqyE3t",
+    "https://pophariini.com/sehidup-semusik/eleventwelfth-rilis-single-baru-menuju-album-11-dan-12",
+    "https://gigsplay.com/eleventwelfth-rilis-act-i-through-ebb-and-flow-rises-single-pembuka-album-12",
+    "Catatan versi: album DIFFERENT hanya dimuat satu kali, memakai versi terlengkap 'DIFFERENT (New ver.)' (12 track, rilis 21 Nov 2025, musicbrainz.org/release/8c195ec0-0325-4cbe-b085-ab257c44c19d); versi pertama 21 Mar 2025 berisi 11 track (tanpa '++another.night.awake.with:YOMAN++').",
+    "Catatan: album '12' (bagian kedua proyek naratif 11 & 12) baru dijadwalkan rilis Desember 2026, jadi belum ada tracklist resmi; hanya dua singel pembukanya yang sudah rilis (ACT I - through ebb and flow / rises dan ACT III - arises / up from the edge).",
+    "Judul track memakai penulisan persis dari rilis resmi: album SIMILAR mengikuti gaya huruf kecil di halaman Bandcamp, rilis lain mengikuti metadata Apple Music/MusicBrainz."
+  ],
+  "albums": [
+    {
+      "title": "In Search of a Good Company",
+      "year": 2014,
+      "type": "single",
+      "tracks": [
+        { "title": "In Search of a Good Company", "duration": 218 }
+      ]
+    },
+    {
+      "title": "Later On",
+      "year": 2015,
+      "type": "single",
+      "tracks": [
+        { "title": "later on", "duration": 209 }
+      ]
+    },
+    {
+      "title": "eleventwelfth",
+      "year": 2017,
+      "type": "ep",
+      "tracks": [
+        { "title": "farther than i might have ever figured", "duration": 101 },
+        { "title": "quite quiet", "duration": 67 },
+        { "title": "violent precaution (silence awaits)", "duration": 158 },
+        { "title": "could have known", "duration": 30 },
+        { "title": "with the weight of it all", "duration": 308 },
+        { "title": "addressing", "duration": 59 },
+        { "title": "your head as my favourite bookstore (feat. Asteriska)", "duration": 193 },
+        { "title": "take care", "duration": 123 },
+        { "title": "later on", "duration": 212 }
+      ]
+    },
+    {
+      "title": "out of nowhere",
+      "year": 2017,
+      "type": "ep",
+      "tracks": [
+        { "title": "along with its consequences", "duration": 102 },
+        { "title": "deeper into the depth", "duration": 138 },
+        { "title": "levitate", "duration": 90 },
+        { "title": "still a part of your home", "duration": 160 }
+      ]
+    },
+    {
+      "title": "a pleasant surprise",
+      "year": 2018,
+      "type": "single",
+      "tracks": [
+        { "title": "hollow", "duration": 198 },
+        { "title": "self-reflecting room", "duration": 263 }
+      ]
+    },
+    {
+      "title": "it’s all my mistakes",
+      "year": 2019,
+      "type": "single",
+      "tracks": [
+        { "title": "it’s all my mistakes", "duration": 381 }
+      ]
+    },
+    {
+      "title": "reality/fantasy",
+      "year": 2020,
+      "type": "single",
+      "tracks": [
+        { "title": "escape me from reality", "duration": 231 },
+        { "title": "capture me to fantasy", "duration": 232 }
+      ]
+    },
+    {
+      "title": "everything after",
+      "year": 2021,
+      "type": "compilation",
+      "tracks": [
+        { "title": "along with its consequences", "duration": 102 },
+        { "title": "deeper into the depth", "duration": 138 },
+        { "title": "levitate", "duration": 90 },
+        { "title": "still a part of your home", "duration": 159 },
+        { "title": "hollow", "duration": 197 },
+        { "title": "self-reflecting room", "duration": 262 },
+        { "title": "it’s all my mistakes", "duration": 381 },
+        { "title": "escape me from reality", "duration": 231 },
+        { "title": "capture me to fantasy", "duration": 231 }
+      ]
+    },
+    {
+      "title": "Back When I Leaned My Back On Her Back",
+      "year": 2021,
+      "type": "single",
+      "tracks": [
+        { "title": "Back When I Leaned My Back On Her Back", "duration": 242 }
+      ]
+    },
+    {
+      "title": "(Stay Here) For a While",
+      "year": 2022,
+      "type": "single",
+      "tracks": [
+        { "title": "(Stay Here) For a While", "duration": 221 }
+      ]
+    },
+    {
+      "title": "Every Question I Withhold, Every Answer You Never Told",
+      "year": 2023,
+      "type": "single",
+      "tracks": [
+        { "title": "Every Question I Withhold, Every Answer You Never Told", "duration": 250 }
+      ]
+    },
+    {
+      "title": "The More I Try To Trace You Forthwith, The Less I Want To Know Where To Find You",
+      "year": 2023,
+      "type": "single",
+      "tracks": [
+        { "title": "The More I Try To Trace You Forthwith, The Less I Want To Know Where To Find You", "duration": 231 }
+      ]
+    },
+    {
+      "title": "another night awake with you on my mind. (feat. Adeliesa)",
+      "year": 2023,
+      "type": "single",
+      "tracks": [
+        { "title": "another night awake with you on my mind. (feat. Adeliesa)", "duration": 246 }
+      ]
+    },
+    {
+      "title": "SIMILAR",
+      "year": 2023,
+      "type": "album",
+      "tracks": [
+        { "title": "back-when-i-leaned-my-back-on-her-back", "duration": 242 },
+        { "title": "only if you weren’t so loud.", "duration": 232 },
+        { "title": "KALA [feat. Mario Camarena]", "duration": 200 },
+        { "title": "another night awake with you on my mind. [feat. Adeliesa]", "duration": 246 },
+        { "title": "(stay here) for a while", "duration": 219 },
+        { "title": "ANTARA", "duration": 154 },
+        { "title": "destined (to fade)", "duration": 168 },
+        { "title": "every question i withhold, every answer you never told", "duration": 250 },
+        { "title": "MASA [feat. Reruntuh]", "duration": 146 },
+        { "title": "the more i try to trace you forthwith, the less i want to know where to find you", "duration": 231 },
+        { "title": "front-and-centre", "duration": 320 }
+      ]
+    },
+    {
+      "title": "stayhere(4AWHILE)+ant/ara",
+      "year": 2024,
+      "type": "single",
+      "tracks": [
+        { "title": "[stayhere(4AWHILE)] (White Chorus ver.)", "duration": 220 },
+        { "title": "ant/ara (Matter Mos ver.)", "duration": 158 }
+      ]
+    },
+    {
+      "title": "ka/la+ANOTHER:night.",
+      "year": 2025,
+      "type": "single",
+      "tracks": [
+        { "title": "ka/la (Littlefingers ver.)", "duration": 200 },
+        { "title": "^ANOTHER:night.a.w.y.o.m.m^ (Mardial ver.)", "duration": 213 }
+      ]
+    },
+    {
+      "title": "so:LOUD+MORE,less",
+      "year": 2025,
+      "type": "ep",
+      "tracks": [
+        { "title": "^o.i.y.w.so:LOUD^ (Morgensoll ver.)", "duration": 164 },
+        { "title": "“THE_MORE,the_less” (Enola ver.)", "duration": 725 }
+      ]
+    },
+    {
+      "title": "DIFFERENT",
+      "year": 2025,
+      "type": "album",
+      "tracks": [
+        { "title": "+B-3-X+ (Perunggu ver.)", "duration": 222 },
+        { "title": "^o.i.y.w.so:LOUD^ (Morgensoll ver.)", "duration": 164 },
+        { "title": "ka/la (Littlefingers ver.)", "duration": 200 },
+        { "title": "^ANOTHER:night.a.w.y.o.m.m^ (Mardial ver.)", "duration": 213 },
+        { "title": "[stayhere(4AWHILE)] (White Chorus ver.)", "duration": 220 },
+        { "title": "ant/ara (Matter Mos ver.)", "duration": 158 },
+        { "title": "[(DESTINED)2fade] (Individual Distortion ver.)", "duration": 193 },
+        { "title": "“every_q,EVERY_A” (In Inertia ver.)", "duration": 314 },
+        { "title": "ma/sa (Reruntuh + Gulf of Meru ver.)", "duration": 265 },
+        { "title": "“THE_MORE,the_less” (Enola ver.)", "duration": 725 },
+        { "title": "+F-&-C+ (Murphy Radio ver.)", "duration": 256 },
+        { "title": "++another.night.awake.with:YOMAN++ (Namoy Budaya ver.)", "duration": 201 }
+      ]
+    },
+    {
+      "title": "ascending faster than before - ACT I : The Beginning",
+      "year": 2025,
+      "type": "single",
+      "tracks": [
+        { "title": "ascending faster than before - ACT I : The Beginning", "duration": 214 }
+      ]
+    },
+    {
+      "title": "to fathom the throes - ACT III : The End",
+      "year": 2026,
+      "type": "single",
+      "tracks": [
+        { "title": "to fathom the throes - ACT III : The End", "duration": 212 }
+      ]
+    },
+    {
+      "title": "last here all alone - ACT III : The Return",
+      "year": 2026,
+      "type": "single",
+      "tracks": [
+        { "title": "last here all alone - ACT III : The Return", "duration": 220 }
+      ]
+    },
+    {
+      "title": "11",
+      "year": 2026,
+      "type": "album",
+      "tracks": [
+        { "title": "aviate - OPENING CREDITS : The Prologue", "duration": 204 },
+        { "title": "far away from here - ACT I : The Setup", "duration": 219 },
+        { "title": "ascending faster than before - ACT I : The Beginning", "duration": 214 },
+        { "title": "turbulence - ACT I : The Departure", "duration": 202 },
+        { "title": "fear of what's beyond - ACT II : The Confrontation", "duration": 240 },
+        { "title": "navigate - ACT II : The Middle (feat. Biru Baru)", "duration": 141 },
+        { "title": "the nocturnal white awaits - ACT II : The Initiation", "duration": 189 },
+        { "title": "collision - ACT III : The Resolution", "duration": 187 },
+        { "title": "to fathom the throes - ACT III : The End", "duration": 210 },
+        { "title": "last here all alone - ACT III : The Return", "duration": 220 },
+        { "title": "communicate - END CREDITS : The Cliffhanger", "duration": 424 }
+      ]
+    },
+    {
+      "title": "ACT I - through ebb and flow / rises",
+      "year": 2026,
+      "type": "single",
+      "tracks": [
+        { "title": "through ebb and flow - ACT I : The Inciting Incident", "duration": 216 },
+        { "title": "rises - ACT I : The First Turning Point", "duration": 176 }
+      ]
+    },
+    {
+      "title": "ACT III - arises / up from the edge",
+      "year": 2026,
+      "type": "single",
+      "tracks": [
+        { "title": "arises - ACT III : The Climax", "duration": 213 },
+        { "title": "up from the edge - ACT III : The Falling Action", "duration": 228 }
+      ]
+    },
+    {
+      "title": "12",
+      "year": 2026,
+      "type": "album",
+      "tracks": []
+    }
+  ]
+}

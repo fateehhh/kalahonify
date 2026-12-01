@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Cache hasil resolver (bisa dibuat ulang dengan tools/*.mjs)
+tools/.lrclib-cache.json
+tools/.youtube-cache.json
+tools/.ug-cache.json

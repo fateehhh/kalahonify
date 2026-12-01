@@ -1,0 +1,810 @@
+{
+ "generatedAt": "2026-12-01T05:33:34.897Z",
+ "provider": "youtube+bandcamp",
+ "note": "Diputar lewat IFrame Player resmi YouTube. Track tanpa entri berarti tidak ada video yang cocok/embed-able.",
+ "resolvedAtGeneration": 114,
+ "totalTracks": 114,
+ "entries": {
+  "colorcode|shiver": {
+   "provider": "youtube",
+   "videoId": "GdohUiVZu6U",
+   "title": "COLORCODE - Shiver (Official Video)",
+   "channel": "COLORCODE",
+   "duration": 142
+  },
+  "colorcode|burden": {
+   "provider": "youtube",
+   "videoId": "dNwfiH0MjnI",
+   "title": "Burden",
+   "channel": "COLORCODE",
+   "duration": 144
+  },
+  "colorcode|life contract": {
+   "provider": "youtube",
+   "videoId": "z-MsxVQK5To",
+   "title": "Life Contract?",
+   "channel": "COLORCODE",
+   "duration": 106
+  },
+  "colorcode|merra": {
+   "provider": "youtube",
+   "videoId": "k9oYTufPcqg",
+   "title": "Merra",
+   "channel": "COLORCODE",
+   "duration": 219
+  },
+  "colorcode|collapsing castle": {
+   "provider": "youtube",
+   "videoId": "e2-XXZaRWvA",
+   "title": "COLORCODE - Collapsing Castle ( Official Visualizer )",
+   "channel": "COLORCODE",
+   "duration": 178
+  },
+  "colorcode|losing passion": {
+   "provider": "youtube",
+   "videoId": "m_it5w1__-4",
+   "title": "Losing Passion",
+   "channel": "COLORCODE",
+   "duration": 119
+  },
+  "colorcode|dreamer": {
+   "provider": "youtube",
+   "videoId": "_X3mr750pWk",
+   "title": "Dreamer",
+   "channel": "COLORCODE",
+   "duration": 75
+  },
+  "colorcode|trapped in a haze feat shafa ashfihani": {
+   "provider": "youtube",
+   "videoId": "5dnLd85wSR4",
+   "title": "COLORCODE - Trapped in a Haze (ft. Shafa Ashfihani) - Official Lyric Video",
+   "channel": "COLORCODE",
+   "duration": 194
+  },
+  "colorcode|depart": {
+   "provider": "youtube",
+   "videoId": "AjxRqjbs0nQ",
+   "title": "Depart",
+   "channel": "COLORCODE",
+   "duration": 89
+  },
+  "colorcode|where the sea sleeps": {
+   "provider": "youtube",
+   "videoId": "WmAOfSKtrXc",
+   "title": "COLORCODE 'Where The Sea Sleeps' (Fanmade Lyric Video)",
+   "channel": "Ahmad Jamal",
+   "duration": 256
+  },
+  "colorcode|all is gone": {
+   "provider": "youtube",
+   "videoId": "5ndfkEO2ROU",
+   "title": "COLORCODE - All Is Gone (Official Music Video)",
+   "channel": "COLORCODE",
+   "duration": 250
+  },
+  "colorcode|submerge": {
+   "provider": "youtube",
+   "videoId": "493xNTrKjgM",
+   "title": "COLORCODE - Submerge (Lyric video)",
+   "channel": "Eclipse Time Records and COLORCODE",
+   "duration": 207
+  },
+  "colorcode|trauma response": {
+   "provider": "youtube",
+   "videoId": "C1AyQ91m-AQ",
+   "title": "COLORCODE - Trauma Response (Lyric video)",
+   "channel": "Eclipse Time Records and COLORCODE",
+   "duration": 159
+  },
+  "colorcode|quiet still": {
+   "provider": "youtube",
+   "videoId": "DabIPXU_AuA",
+   "title": "COLORCODE - Quiet & Still (Official Lyric Video)",
+   "channel": "Eclipse Time Records and COLORCODE",
+   "duration": 192
+  },
+  "colorcode|seeing blind": {
+   "provider": "youtube",
+   "videoId": "_hsY80yQyCY",
+   "title": "COLORCODE - Seeing Blind (Official Lyric Video)",
+   "channel": "Eclipse Time Records and COLORCODE",
+   "duration": 220
+  },
+  "colorcode|spiritual lament": {
+   "provider": "youtube",
+   "videoId": "wD33R880nvU",
+   "title": "COLORCODE - Spiritual Lament (Official Lyric Video)",
+   "channel": "Eclipse Time Records and COLORCODE",
+   "duration": 222
+  },
+  "colorcode|a reprise": {
+   "provider": "youtube",
+   "videoId": "NDObsL8G9bs",
+   "title": "COLORCODE - A Reprise (Official Lyric Video)",
+   "channel": "Eclipse Time Records and COLORCODE",
+   "duration": 118
+  },
+  "colorcode|photograph the trees you": {
+   "provider": "youtube",
+   "videoId": "J8nGZPFl8nA",
+   "title": "COLORCODE - Photograph: The Trees & You (Official Lyric Video)",
+   "channel": "Eclipse Time Records and COLORCODE",
+   "duration": 232
+  },
+  "colorcode|sway feat sekar agny": {
+   "provider": "youtube",
+   "videoId": "3EszkD0Wwp8",
+   "title": "COLORCODE - Sway [feat. Sekar Agny] (Official Lyric Video)",
+   "channel": "Eclipse Time Records and COLORCODE",
+   "duration": 248
+  },
+  "colorcode|khusni": {
+   "provider": "youtube",
+   "videoId": "-pYh5TENOSI",
+   "title": "COLORCODE - Khusni (Official Lyric Video)",
+   "channel": "Eclipse Time Records and COLORCODE",
+   "duration": 213
+  },
+  "colorcode|jinx": {
+   "provider": "youtube",
+   "videoId": "C3pGe7J8Lvk",
+   "title": "COLORCODE - Jinx (Official Lyric Video)",
+   "channel": "Eclipse Time Records and COLORCODE",
+   "duration": 263
+  },
+  "eleventwelfth|quite quiet": {
+   "provider": "youtube",
+   "videoId": "lZgxpwtBres",
+   "title": "quite quiet",
+   "channel": "eleventwelfth",
+   "duration": 68
+  },
+  "eleventwelfth|later on": {
+   "provider": "youtube",
+   "videoId": "zZ0GvmOrOQg",
+   "title": "Eleventwelfth - Later On (Lyric Video)",
+   "channel": "Rough MusicLyric",
+   "duration": 211
+  },
+  "eleventwelfth|farther than i might have ever figured": {
+   "provider": "youtube",
+   "videoId": "DVhP9bRzzO8",
+   "title": "farther than i might have ever figured",
+   "channel": "eleventwelfth",
+   "duration": 102
+  },
+  "eleventwelfth|violent precaution silence awaits": {
+   "provider": "youtube",
+   "videoId": "YWGJH2lgkEk",
+   "title": "violent precaution (silence awaits)",
+   "channel": "eleventwelfth",
+   "duration": 158
+  },
+  "eleventwelfth|could have known": {
+   "provider": "youtube",
+   "videoId": "ETDfqkyqCs4",
+   "title": "could have known",
+   "channel": "eleventwelfth",
+   "duration": 31
+  },
+  "eleventwelfth|addressing": {
+   "provider": "youtube",
+   "videoId": "43pPIkQECVg",
+   "title": "addressing",
+   "channel": "eleventwelfth",
+   "duration": 60
+  },
+  "eleventwelfth|your head as my favourite bookstore feat asteriska": {
+   "provider": "youtube",
+   "videoId": "srxrsXwJQ_Q",
+   "title": "eleventwelfth feat. asteriska - your head as my favourite bookstore [Official Audio]",
+   "channel": "eleventwelfth",
+   "duration": 195
+  },
+  "eleventwelfth|with the weight of it all": {
+   "provider": "youtube",
+   "videoId": "voKCuqlQNFg",
+   "title": "with the weight of it all",
+   "channel": "eleventwelfth",
+   "duration": 309
+  },
+  "eleventwelfth|levitate": {
+   "provider": "youtube",
+   "videoId": "VkFE8-XPjlQ",
+   "title": "levitate",
+   "channel": "eleventwelfth",
+   "duration": 91
+  },
+  "eleventwelfth|b 3 x perunggu ver": {
+   "provider": "youtube",
+   "videoId": "oyhQOO0F9_M",
+   "title": "+B-3-X+ (Perunggu ver.)",
+   "channel": "eleventwelfth",
+   "duration": 222
+  },
+  "eleventwelfth|take care": {
+   "provider": "youtube",
+   "videoId": "ZH_CtnsjB2o",
+   "title": "take care",
+   "channel": "eleventwelfth",
+   "duration": 123
+  },
+  "eleventwelfth|along with its consequences": {
+   "provider": "youtube",
+   "videoId": "WQ9tRy2phl4",
+   "title": "along with its consequences",
+   "channel": "eleventwelfth",
+   "duration": 103
+  },
+  "eleventwelfth|your head as my favourite book store": {
+   "provider": "youtube",
+   "videoId": "srxrsXwJQ_Q",
+   "title": "eleventwelfth feat. asteriska - your head as my favourite bookstore [Official Audio]",
+   "channel": "eleventwelfth",
+   "duration": 195
+  },
+  "eleventwelfth|still a part of your home": {
+   "provider": "youtube",
+   "videoId": "B-YWLPzHgBw",
+   "title": "still a part of your home",
+   "channel": "eleventwelfth",
+   "duration": 160
+  },
+  "eleventwelfth|hollow": {
+   "provider": "youtube",
+   "videoId": "706slPlRAv0",
+   "title": "eleventwelfth - hollow [official audio]",
+   "channel": "eleventwelfth",
+   "duration": 198
+  },
+  "eleventwelfth|self reflecting room": {
+   "provider": "youtube",
+   "videoId": "WFkxAQkIvPE",
+   "title": "eleventwelfth - self-reflecting room [official audio]",
+   "channel": "eleventwelfth",
+   "duration": 264
+  },
+  "eleventwelfth|it s all my mistakes": {
+   "provider": "youtube",
+   "videoId": "xY2sf8uZDEk",
+   "title": "eleventwelfth - it's all my mistakes [official audio]",
+   "channel": "eleventwelfth",
+   "duration": 382
+  },
+  "eleventwelfth|escape me from reality": {
+   "provider": "youtube",
+   "videoId": "X8g0mA7WnY4",
+   "title": "eleventwelfth - escape me from reality [official lyric video]",
+   "channel": "eleventwelfth",
+   "duration": 232
+  },
+  "eleventwelfth|back when i leaned my back on her back": {
+   "provider": "youtube",
+   "videoId": "jHJPbXjniFY",
+   "title": "back when i leaned my back on her back",
+   "channel": "eleventwelfth",
+   "duration": 243
+  },
+  "eleventwelfth|stay here for a while": {
+   "provider": "youtube",
+   "videoId": "XFkSjYG5Qok",
+   "title": "eleventwelfth - (stay here) for a while [official lyric video]",
+   "channel": "eleventwelfth",
+   "duration": 220
+  },
+  "eleventwelfth|every question i withhold every answer you never told": {
+   "provider": "youtube",
+   "videoId": "8vCMzjJ4o3M",
+   "title": "eleventwelfth - every question i withhold, every answer you never told [official lyric video]",
+   "channel": "eleventwelfth",
+   "duration": 251
+  },
+  "eleventwelfth|the more i try to trace you forthwith the less i want to know where to find you": {
+   "provider": "youtube",
+   "videoId": "_I5t9YnTFxE",
+   "title": "eleventwelfth - the more i try to trace you forthwith, the less i want to know where to find you",
+   "channel": "eleventwelfth",
+   "duration": 231
+  },
+  "eleventwelfth|only if you weren t so loud": {
+   "provider": "youtube",
+   "videoId": "sOLyKV9Akpw",
+   "title": "only if you weren’t so loud.",
+   "channel": "eleventwelfth",
+   "duration": 232
+  },
+  "eleventwelfth|kala feat mario camarena": {
+   "provider": "youtube",
+   "videoId": "PLL_tULSee8",
+   "title": "KALA (feat. Mario Camarena)",
+   "channel": "eleventwelfth",
+   "duration": 200
+  },
+  "eleventwelfth|antara": {
+   "provider": "youtube",
+   "videoId": "Nl7dXt-fmiA",
+   "title": "ANTARA",
+   "channel": "eleventwelfth",
+   "duration": 155
+  },
+  "eleventwelfth|another night awake with you on my mind feat adeliesa": {
+   "provider": "youtube",
+   "videoId": "ZgSuVpvqHq8",
+   "title": "eleventwelfth feat. Adeliesa - another night awake with you on my mind. [official lyric video]",
+   "channel": "eleventwelfth",
+   "duration": 247
+  },
+  "eleventwelfth|destined to fade": {
+   "provider": "youtube",
+   "videoId": "GIz7frRAPqs",
+   "title": "destined (to fade)",
+   "channel": "eleventwelfth",
+   "duration": 169
+  },
+  "eleventwelfth|masa feat reruntuh": {
+   "provider": "youtube",
+   "videoId": "L5IpydYPaqE",
+   "title": "MASA (feat. Reruntuh)",
+   "channel": "eleventwelfth",
+   "duration": 147
+  },
+  "eleventwelfth|front and centre": {
+   "provider": "youtube",
+   "videoId": "kX3HtbGNUyA",
+   "title": "front-and-centre",
+   "channel": "eleventwelfth",
+   "duration": 321
+  },
+  "eleventwelfth|ant ara matter mos ver": {
+   "provider": "youtube",
+   "videoId": "8JtSBModHxE",
+   "title": "ant/ara (Matter Mos ver.)",
+   "channel": "eleventwelfth",
+   "duration": 158
+  },
+  "eleventwelfth|stayhere 4awhile white chorus ver": {
+   "provider": "youtube",
+   "videoId": "us0pLyYacFo",
+   "title": "⁠stayhere(4AWHILE)] (White Chorus ver.)",
+   "channel": "eleventwelfth",
+   "duration": 221
+  },
+  "eleventwelfth|another night a w y o m m mardial ver": {
+   "provider": "youtube",
+   "videoId": "G0oxJ3BqEho",
+   "title": "^ANOTHER:night.a.w.y.o.m.m^ (Mardial ver.)",
+   "channel": "eleventwelfth",
+   "duration": 213
+  },
+  "eleventwelfth|ka la littlefingers ver": {
+   "provider": "youtube",
+   "videoId": "rQ55wyZhiQ8",
+   "title": "ka/la (Littlefingers ver.)",
+   "channel": "eleventwelfth",
+   "duration": 200
+  },
+  "eleventwelfth|o i y w so loud morgensoll ver": {
+   "provider": "youtube",
+   "videoId": "1uwE2dNh_TE",
+   "title": "^o.i.y.w.so:LOUD^ (Morgensoll ver.)",
+   "channel": "eleventwelfth",
+   "duration": 165
+  },
+  "eleventwelfth|the more the less enola ver": {
+   "provider": "youtube",
+   "videoId": "qt3WKfIeRoM",
+   "title": "⁠“THE_MORE,the_less” (Enola ver.)",
+   "channel": "eleventwelfth",
+   "duration": 725
+  },
+  "eleventwelfth|destined 2fade individual distortion ver": {
+   "provider": "youtube",
+   "videoId": "-KHt8f48miY",
+   "title": "[(DESTINED)2fade] (Individual Distortion ver.)",
+   "channel": "eleventwelfth",
+   "duration": 194
+  },
+  "eleventwelfth|ma sa reruntuh gulf of meru ver": {
+   "provider": "youtube",
+   "videoId": "ylzpoqiAZhY",
+   "title": "ma/sa (Reruntuh + Gulf of Meru ver.)",
+   "channel": "eleventwelfth",
+   "duration": 265
+  },
+  "eleventwelfth|every q every a in inertia ver": {
+   "provider": "youtube",
+   "videoId": "Hkai8lfosNM",
+   "title": "“every_q,EVERY_A” (In Inertia ver.)",
+   "channel": "eleventwelfth",
+   "duration": 314
+  },
+  "eleventwelfth|another night awake with yoman namoy budaya ver": {
+   "provider": "youtube",
+   "videoId": "bY_E_1SZnCM",
+   "title": "++another.night.awake.with:YOMAN++ (Namoy Budaya ver.)",
+   "channel": "eleventwelfth",
+   "duration": 201
+  },
+  "eleventwelfth|f c murphy radio ver": {
+   "provider": "youtube",
+   "videoId": "ob2Irj4iAR0",
+   "title": "+F-&-C+ (Murphy Radio ver.)",
+   "channel": "eleventwelfth",
+   "duration": 256
+  },
+  "eleventwelfth|to fathom the throes act iii the end": {
+   "provider": "youtube",
+   "videoId": "4QVJUK_mSZQ",
+   "title": "eleventwelfth — to fathom the throes - ACT III : The End (Official Animated Lyric Video)",
+   "channel": "eleventwelfth",
+   "duration": 213
+  },
+  "eleventwelfth|ascending faster than before act i the beginning": {
+   "provider": "youtube",
+   "videoId": "obszYR_LW58",
+   "title": "eleventwelfth — ascending faster than before - ACT I : The Beginning (Official Music Video)",
+   "channel": "eleventwelfth",
+   "duration": 263
+  },
+  "eleventwelfth|last here all alone act iii the return": {
+   "provider": "youtube",
+   "videoId": "iRBOET1AVEM",
+   "title": "eleventwelfth — last here all alone - ACT III : The Return (Official Animated Lyric Video)",
+   "channel": "eleventwelfth",
+   "duration": 220
+  },
+  "eleventwelfth|aviate opening credits the prologue": {
+   "provider": "youtube",
+   "videoId": "oZYy8AKNc9E",
+   "title": "eleventwelfth — aviate - OPENING CREDITS : The Prologue (Official Animated Lyric Video)",
+   "channel": "eleventwelfth",
+   "duration": 213
+  },
+  "eleventwelfth|far away from here act i the setup": {
+   "provider": "youtube",
+   "videoId": "KrVdFrJf6Iw",
+   "title": "eleventwelfth — far away from here - ACT I : The Setup (Official Animated Lyric Video)",
+   "channel": "eleventwelfth",
+   "duration": 226
+  },
+  "eleventwelfth|turbulence act i the departure": {
+   "provider": "youtube",
+   "videoId": "16EOR_R8Ntg",
+   "title": "eleventwelfth — turbulence - ACT I : The Departure (Official Animated Video)",
+   "channel": "eleventwelfth",
+   "duration": 204
+  },
+  "eleventwelfth|fear of what s beyond act ii the confrontation": {
+   "provider": "youtube",
+   "videoId": "q4rScK3OlaU",
+   "title": "eleventwelfth — fear of what's beyond - ACT II : The Confrontation (Official Animated Lyric Video)",
+   "channel": "eleventwelfth",
+   "duration": 244
+  },
+  "eleventwelfth|navigate act ii the middle feat biru baru": {
+   "provider": "youtube",
+   "videoId": "PKsaPkmQos0",
+   "title": "eleventwelfth feat. Biru Baru — navigate - ACT II : The Middle (Official Animated Lyric Video)",
+   "channel": "eleventwelfth",
+   "duration": 143
+  },
+  "eleventwelfth|the nocturnal white awaits act ii the initiation": {
+   "provider": "youtube",
+   "videoId": "k2Ukqz2MIrM",
+   "title": "eleventwelfth — the nocturnal white awaits - ACT II : The Initiation (Official Animated Lyric Video)",
+   "channel": "eleventwelfth",
+   "duration": 192
+  },
+  "eleventwelfth|collision act iii the resolution": {
+   "provider": "youtube",
+   "videoId": "0i165F4HU4s",
+   "title": "eleventwelfth — collision - ACT III : The Resolution (Official Animated Video)",
+   "channel": "eleventwelfth",
+   "duration": 190
+  },
+  "eleventwelfth|communicate end credits the cliffhanger": {
+   "provider": "youtube",
+   "videoId": "kElyPQkt8ng",
+   "title": "eleventwelfth — communicate - END CREDITS: The Cliffhanger (Official Animated Lyric Video)",
+   "channel": "eleventwelfth",
+   "duration": 427
+  },
+  "eleventwelfth|through ebb and flow act i the inciting incident": {
+   "provider": "youtube",
+   "videoId": "rNljv2EYzJE",
+   "title": "eleventwelfth — through ebb and flow - ACT I : The Inciting Incident (Official Animated Lyric Video)",
+   "channel": "eleventwelfth",
+   "duration": 218
+  },
+  "eleventwelfth|rises act i the first turning point": {
+   "provider": "youtube",
+   "videoId": "LH2XwGMuht8",
+   "title": "eleventwelfth — rises - ACT I : The First Turning Point (Official Animated Video)",
+   "channel": "eleventwelfth",
+   "duration": 179
+  },
+  "eleventwelfth|arises act iii the climax": {
+   "provider": "youtube",
+   "videoId": "ZUHFRDu-lQQ",
+   "title": "eleventwelfth — arises - ACT III : The Climax (Official Animated Video)",
+   "channel": "eleventwelfth",
+   "duration": 216
+  },
+  "eleventwelfth|up from the edge act iii the falling action": {
+   "provider": "youtube",
+   "videoId": "ibHxl2cPeiM",
+   "title": "eleventwelfth — up from the edge - ACT III : The Falling Action (Official Animated Lyric Video)",
+   "channel": "eleventwelfth",
+   "duration": 231
+  },
+  "beijing-connection|watching you disappear into the great unknown": {
+   "provider": "youtube",
+   "videoId": "x0WAFeruuMI",
+   "title": "Beijing Connection - Watching You Disappear into the Great Unknown (Official Lyric Video)",
+   "channel": "Beijing Connection",
+   "duration": 253
+  },
+  "beijing-connection|from a long forgotten time": {
+   "provider": "youtube",
+   "videoId": "k9MgejVy1eo",
+   "title": "From a Long-Forgotten Time",
+   "channel": "Beijing Connection",
+   "duration": 123
+  },
+  "beijing-connection|if you are a mistake i ll make it twice": {
+   "provider": "youtube",
+   "videoId": "iInMRr7Ysps",
+   "title": "If You Are a Mistake, I'll Make It Twice",
+   "channel": "Beijing Connection",
+   "duration": 233
+  },
+  "beijing-connection|she wrote the ending before we spoke the word": {
+   "provider": "youtube",
+   "videoId": "twdVmX3Rlk4",
+   "title": "She Wrote the Ending Before We Spoke the Word",
+   "channel": "Beijing Connection",
+   "duration": 246
+  },
+  "beijing-connection|how could i know how to fall out love": {
+   "provider": "youtube",
+   "videoId": "9w6Dsz17bWo",
+   "title": "Beijing Connection - How could I know how to fall out love (MV)",
+   "channel": "Beijing Connection",
+   "duration": 248
+  },
+  "beijing-connection|aku tidak berencana memilih orang orang yang tidak memilihku": {
+   "provider": "youtube",
+   "videoId": "of-rc4qvKUk",
+   "title": "Beijing Connection - Aku tidak berencana memilih  orang orang yang tidak memilihku (M/V)",
+   "channel": "Beijing Connection",
+   "duration": 191
+  },
+  "beijing-connection|from best friends to lovers from lovers to strangers": {
+   "provider": "youtube",
+   "videoId": "WsHXbanOVuo",
+   "title": "From Best Friends to Lovers, from Lovers to Strangers",
+   "channel": "Beijing Connection",
+   "duration": 217
+  },
+  "beijing-connection|you call me possessive i call it the fear of losing you": {
+   "provider": "youtube",
+   "videoId": "Y_6ZWh5w9kw",
+   "title": "You Call Me Possessive, I Call It the Fear of Losing You",
+   "channel": "Beijing Connection",
+   "duration": 201
+  },
+  "beijing-connection|it is the reality in which we re apart that hurts feat brandon hilton": {
+   "provider": "youtube",
+   "videoId": "No079Q8roOE",
+   "title": "Beijing Connection - It is the reality in which we're apart that hurts (Feat. Brandon Hilton)",
+   "channel": "cindera mahendra putra",
+   "duration": 192
+  },
+  "beijing-connection|the last amazing grass": {
+   "provider": "youtube",
+   "videoId": "Pc-Of1mM3uU",
+   "title": "The Last Amazing Grass",
+   "channel": "Beijing Connection",
+   "duration": 210
+  },
+  "beijing-connection|titik": {
+   "provider": "youtube",
+   "videoId": "kxjOdql6xfA",
+   "title": "Titik",
+   "channel": "Beijing Connection",
+   "duration": 223
+  },
+  "beijing-connection|for those of us who try to keep remembering": {
+   "provider": "youtube",
+   "videoId": "5xKQJ2wPv7Y",
+   "title": "For Those of Us Who Try to Keep Remembering",
+   "channel": "Beijing Connection",
+   "duration": 196
+  },
+  "beijing-connection|this ending wasn t the one that i wanted": {
+   "provider": "youtube",
+   "videoId": "crOSC22KUz8",
+   "title": "Beijing Connection - This ending wasn't the one that I wanted (Official Lyric Video)",
+   "channel": "Beijing Connection",
+   "duration": 182
+  },
+  "beijing-connection|nowadays burger is not my favorite food anymore": {
+   "provider": "youtube",
+   "videoId": "cFWZdvhaizU",
+   "title": "Beijing Connection - Nowadays, Burger is Not My Favorite Food Anymore",
+   "channel": "Beijing Connection",
+   "duration": 207
+  },
+  "beijing-connection|we should ve left our hearts in the south where they first met": {
+   "provider": "youtube",
+   "videoId": "Lh-7_s-GoPA",
+   "title": "Beijing Connection - We Should've Left Our Hearts in The South Where They First Met [M/V]",
+   "channel": "Beijing Connection",
+   "duration": 209
+  },
+  "enjoy-drink|berantakan": {
+   "provider": "youtube",
+   "videoId": "X_yWqi0hpjg",
+   "title": "ENJOY DRINK - Berantakan",
+   "channel": "ENJOY DRINK",
+   "duration": 207
+  },
+  "beijing-connection|we aren t meant to be together because you want a peace and i want a noise feat wendra": {
+   "provider": "youtube",
+   "videoId": "tlNYvcIRY_Y",
+   "title": "Beijing Connection — We Aren't Meant to Be Together Because You Want a Peace and I Want a Noise",
+   "channel": "drifting with the ice",
+   "duration": 214
+  },
+  "enjoy-drink|pemenangmu": {
+   "provider": "youtube",
+   "videoId": "Ajqdidg1NeQ",
+   "title": "ENJOY DRINK - Pemenangmu (Official Video Lyric)",
+   "channel": "ENJOY DRINK",
+   "duration": 184
+  },
+  "enjoy-drink|khayalan sehat": {
+   "provider": "youtube",
+   "videoId": "W4qwXnzCWtw",
+   "title": "ENJOY DRINK - KHAYALAN SEHAT (Official Music Video)",
+   "channel": "ENJOY DRINK",
+   "duration": 236
+  },
+  "enjoy-drink|hey anak kecil": {
+   "provider": "youtube",
+   "videoId": "BzzgJBJbfSI",
+   "title": "ENJOY DRINK - Hey Anak Kecil ! (Official Video Lyric)",
+   "channel": "ENJOY DRINK",
+   "duration": 234
+  },
+  "enjoy-drink|yakinkan": {
+   "provider": "youtube",
+   "videoId": "AB3b8VYPkyg",
+   "title": "ENJOY DRINK - YAKINKAN (Sketch Music Video)",
+   "channel": "ENJOY DRINK",
+   "duration": 220
+  },
+  "enjoy-drink|ambigu": {
+   "provider": "youtube",
+   "videoId": "iXDfLzneNEg",
+   "title": "ENJOY DRINK - AMBIGU (Official Music Video)",
+   "channel": "ENJOY DRINK",
+   "duration": 220
+  },
+  "enjoy-drink|hati yang tegar": {
+   "provider": "youtube",
+   "videoId": "x8uc3p-Nvp4",
+   "title": "ENJOY DRINK - HATI YANG TEGAR (AI Music Video)",
+   "channel": "ENJOY DRINK",
+   "duration": 162
+  },
+  "enjoy-drink|rachel feat yansoy": {
+   "provider": "youtube",
+   "videoId": "qtspcbTOvuM",
+   "title": "ENJOY DRINK - RACHEL ft. Yansoy (Official Lyric Video)",
+   "channel": "ENJOY DRINK",
+   "duration": 267
+  },
+  "enjoy-drink|rachel orchestral bumper": {
+   "provider": "youtube",
+   "videoId": "rKAsd53t83Q",
+   "title": "Rachel (Orchestral Bumper)",
+   "channel": "ENJOY DRINK",
+   "duration": 86
+  },
+  "enjoy-drink|was it goodbye": {
+   "provider": "youtube",
+   "videoId": "VVi8fpSDFqc",
+   "title": "ENJOY DRINK - WAS IT GOODBYE? (Official Lyric Video)",
+   "channel": "ENJOY DRINK",
+   "duration": 255
+  },
+  "enjoy-drink|pearls": {
+   "provider": "youtube",
+   "videoId": "op87dOkv1Mc",
+   "title": "ENJOY DRINK - PEARLS (Official Lyric Video)",
+   "channel": "ENJOY DRINK",
+   "duration": 102
+  },
+  "enjoy-drink|mariana s fall": {
+   "provider": "youtube",
+   "videoId": "e18MgAhdnCk",
+   "title": "ENJOY DRINK - MARIANA’S FALL (Official Lyric Video)",
+   "channel": "ENJOY DRINK",
+   "duration": 194
+  },
+  "enjoy-drink|7": {
+   "provider": "youtube",
+   "videoId": "mDBN4a5huDU",
+   "title": "ENJOY DRINK - 7 (Official Lyric Video)",
+   "channel": "ENJOY DRINK",
+   "duration": 175
+  },
+  "enjoy-drink|liminal": {
+   "provider": "youtube",
+   "videoId": "er5uPnNlwZ4",
+   "title": "liminal",
+   "channel": "ENJOY DRINK",
+   "duration": 106
+  },
+  "enjoy-drink|plumeria": {
+   "provider": "youtube",
+   "videoId": "78LzY9h1GC8",
+   "title": "Plumeria",
+   "channel": "ENJOY DRINK",
+   "duration": 209
+  },
+  "enjoy-drink|favorite jacket feat nick booth": {
+   "provider": "youtube",
+   "videoId": "Qckqc1zVfXw",
+   "title": "ENJOY DRINK - FAVORITE JACKET ft. Nick Booth Bouquet (Official Lyric Video)",
+   "channel": "ENJOY DRINK",
+   "duration": 243
+  },
+  "enjoy-drink|teenage blue feat dev": {
+   "provider": "youtube",
+   "videoId": "pewaGVzTIfY",
+   "title": "teenage blue",
+   "channel": "ENJOY DRINK",
+   "duration": 318
+  },
+  "enjoy-drink|you losing the star": {
+   "provider": "youtube",
+   "videoId": "YTqrLgQ4-9k",
+   "title": "you losing the star",
+   "channel": "ENJOY DRINK",
+   "duration": 271
+  },
+  "enjoy-drink|vivid dream": {
+   "provider": "youtube",
+   "videoId": "jDEAltX7-cQ",
+   "title": "Vivid Dream",
+   "channel": "ENJOY DRINK",
+   "duration": 277
+  },
+  "eleventwelfth|in search of a good company": {
+   "provider": "bandcamp",
+   "trackId": 90270007,
+   "title": "In Search of a Good Company",
+   "duration": 219,
+   "url": "https://eleventwelfth.bandcamp.com/track/in-search-of-a-good-company",
+   "album": "In Search of a Good Company"
+  },
+  "eleventwelfth|deeper into the depth": {
+   "provider": "bandcamp",
+   "trackId": 3131957758,
+   "title": "deeper into the depth",
+   "duration": 138,
+   "url": "https://eleventwelfth.bandcamp.com/track/deeper-into-the-depth",
+   "album": "everything after"
+  },
+  "eleventwelfth|capture me to fantasy": {
+   "provider": "bandcamp",
+   "trackId": 3345773677,
+   "title": "capture me to fantasy",
+   "duration": 232,
+   "url": "https://eleventwelfth.bandcamp.com/track/capture-me-to-fantasy",
+   "album": "everything after"
+  }
+ }
+}

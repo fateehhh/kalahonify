@@ -1,0 +1,110 @@
+{
+  "name": "Beijing Connection",
+  "slug": "beijing-connection",
+  "sources": [
+    "https://beijingconnection.bandcamp.com/",
+    "https://beijingconnection.bandcamp.com/track/we-should-ve-left-our-hearts-in-the-south-where-they-first-met",
+    "https://music.apple.com/us/artist/beijing-connection/1551452636",
+    "https://music.apple.com/id/artist/beijing-connection/1551452636",
+    "https://open.spotify.com/artist/1T7oAKo10EwQ2XmK7raEi4",
+    "https://music.apple.com/us/album/when-this-is-all-over-would-you-remember-my-name-ep/6796955404",
+    "https://music.apple.com/us/album/you-are-the-best-thing-to-come-out-of-the-end-of-the-world-for-me/6795966263",
+    "https://music.apple.com/id/album/for-those-of-us-who-try-to-keep-remembering-single/6794331068",
+    "https://music.apple.com/id/album/we-arent-meant-to-be-together-because-you-want-a/6794332533",
+    "https://genius.com/artists/Beijing-connection",
+    "https://lyrics.lyricfind.com/artists/beijing-connection",
+    "https://musicbrainz.org/ws/2/artist/8db7d423-3f4d-4c56-8b80-d30487288125?inc=release-groups&fmt=json",
+    "https://api.deezer.com/artist/121904982/albums",
+    "https://itunes.apple.com/lookup?id=1551452636&entity=album"
+  ],
+  "albums": [
+    {
+      "title": "When This Is All over, Would You Remember My Name?",
+      "year": 2026,
+      "type": "ep",
+      "tracks": [
+        { "title": "From a Long-Forgotten Time", "duration": 123 },
+        { "title": "Watching You Disappear into the Great Unknown", "duration": 255 },
+        { "title": "If You Are a Mistake, I'll Make It Twice", "duration": 232 },
+        { "title": "How Could I Know How to Fall out Love", "duration": 201 },
+        { "title": "She Wrote the Ending Before We Spoke the Word", "duration": 245 },
+        { "title": "Aku Tidak Berencana Memilih Orang-Orang Yang Tidak Memilihku", "duration": 191 }
+      ]
+    },
+    {
+      "title": "You Are the Best Thing to Come out of the End of the World for Me",
+      "year": 2021,
+      "type": "ep",
+      "tracks": [
+        { "title": "From Best Friends to Lovers, from Lovers to Strangers", "duration": 217 },
+        { "title": "You Call Me Possessive, I Call It the Fear of Losing You", "duration": 200 },
+        { "title": "It Is the Reality in Which We're Apart That Hurts (feat. Brandon Hilton)", "duration": 192 },
+        { "title": "The Last Amazing Grass", "duration": 209 }
+      ]
+    },
+    {
+      "title": "How Could I Know How to Fall out Love",
+      "year": 2026,
+      "type": "single",
+      "tracks": [
+        { "title": "How Could I Know How to Fall out Love", "duration": 201 }
+      ]
+    },
+    {
+      "title": "Watching You Disappear into the Great Unknown",
+      "year": 2026,
+      "type": "single",
+      "tracks": [
+        { "title": "Watching You Disappear into the Great Unknown", "duration": 255 }
+      ]
+    },
+    {
+      "title": "Titik",
+      "year": 2025,
+      "type": "single",
+      "tracks": [
+        { "title": "Titik", "duration": 223 }
+      ]
+    },
+    {
+      "title": "For Those of Us Who Try to Keep Remembering",
+      "year": 2024,
+      "type": "single",
+      "tracks": [
+        { "title": "For Those of Us Who Try to Keep Remembering", "duration": 196 }
+      ]
+    },
+    {
+      "title": "This Ending Wasn't the One That I Wanted",
+      "year": 2024,
+      "type": "single",
+      "tracks": [
+        { "title": "This Ending Wasn't the One That I Wanted", "duration": 171 }
+      ]
+    },
+    {
+      "title": "We Aren't Meant to Be Together Because You Want a Peace and I Want a Noise",
+      "year": 2022,
+      "type": "single",
+      "tracks": [
+        { "title": "We Aren't Meant to Be Together Because You Want a Peace and I Want a Noise (feat. wendra)", "duration": 210 }
+      ]
+    },
+    {
+      "title": "Nowadays, Burger Is Not My Favorite Food Anymore",
+      "year": 2021,
+      "type": "single",
+      "tracks": [
+        { "title": "Nowadays, Burger Is Not My Favorite Food Anymore", "duration": 208 }
+      ]
+    },
+    {
+      "title": "We Should've Left Our Hearts in the South Where They First Met",
+      "year": 2021,
+      "type": "single",
+      "tracks": [
+        { "title": "We Should've Left Our Hearts in the South Where They First Met", "duration": 208 }
+      ]
+    }
+  ]
+}

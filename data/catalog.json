@@ -1,0 +1,1437 @@
+{
+ "generatedAt": "2026-12-01T04:51:55.342Z",
+ "lyricSource": "https://lrclib.net",
+ "note": "Katalog menyimpan metadata saja; lirik diambil app dari LRCLIB saat lagu dibuka.",
+ "bands": [
+  {
+   "slug": "colorcode",
+   "name": "COLORCODE",
+   "albums": [
+    {
+     "title": "Shiver",
+     "year": 2022,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Shiver",
+       "duration": 145,
+       "lrclibId": 10198746,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Pain That I Buried Inside",
+     "year": 2023,
+     "type": "ep",
+     "tracks": [
+      {
+       "title": "Shiver",
+       "duration": 145,
+       "lrclibId": 10198746,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Burden",
+       "duration": 144,
+       "lrclibId": 10198762,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Life Contract?",
+       "duration": 105,
+       "lrclibId": 10411027,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Merra",
+       "duration": 218,
+       "lrclibId": 9962589,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Collapsing Castle",
+     "year": 2023,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Collapsing Castle",
+       "duration": 174,
+       "lrclibId": 10076316,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Check My Sanity",
+     "year": 2024,
+     "type": "ep",
+     "tracks": [
+      {
+       "title": "Losing Passion",
+       "duration": 118,
+       "lrclibId": 10702617,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Dreamer",
+       "duration": 74,
+       "lrclibId": 12807745,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Trapped in a Haze (feat. Shafa Ashfihani)",
+       "duration": 193,
+       "lrclibId": 36766789,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Depart",
+       "duration": 88,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Where the Sea Sleeps // All Is Gone",
+     "year": 2025,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Where the Sea Sleeps",
+       "duration": 255,
+       "lrclibId": 20775930,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "All Is Gone",
+       "duration": 251,
+       "lrclibId": 17777319,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Submerge / Trauma Response",
+     "year": 2026,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Submerge",
+       "duration": 206,
+       "lrclibId": 38135196,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Trauma Response",
+       "duration": 157,
+       "lrclibId": 38133914,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Constant Change",
+     "year": 2026,
+     "type": "album",
+     "tracks": [
+      {
+       "title": "Submerge",
+       "duration": 206,
+       "lrclibId": 38135196,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Spiritual Lament",
+       "duration": 221,
+       "lrclibId": 38560545,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Seeing Blind",
+       "duration": 219,
+       "lrclibId": 38469938,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Quiet & Still",
+       "duration": 192,
+       "lrclibId": 38886256,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Sway (feat. Sekar Agny)",
+       "duration": 248,
+       "lrclibId": 38448686,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Photograph: The Trees & You",
+       "duration": 231,
+       "lrclibId": 39963412,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "A Reprise",
+       "duration": 117,
+       "lrclibId": 38603141,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Trauma Response",
+       "duration": 157,
+       "lrclibId": 38133914,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Jinx",
+       "duration": 262,
+       "lrclibId": 39493547,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Khusni",
+       "duration": 212,
+       "lrclibId": 39114827,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "eleventwelfth",
+   "name": "eleventwelfth",
+   "albums": [
+    {
+     "title": "In Search of a Good Company",
+     "year": 2014,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "In Search of a Good Company",
+       "duration": 218,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Later On",
+     "year": 2015,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "later on",
+       "duration": 209,
+       "lrclibId": 10586706,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "eleventwelfth",
+     "year": 2017,
+     "type": "ep",
+     "tracks": [
+      {
+       "title": "farther than i might have ever figured",
+       "duration": 101,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "quite quiet",
+       "duration": 67,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "violent precaution (silence awaits)",
+       "duration": 158,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "could have known",
+       "duration": 30,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "with the weight of it all",
+       "duration": 308,
+       "lrclibId": 10585447,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "addressing",
+       "duration": 59,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "your head as my favourite bookstore (feat. Asteriska)",
+       "duration": 193,
+       "lrclibId": 10074328,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "take care",
+       "duration": 123,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "later on",
+       "duration": 212,
+       "lrclibId": 10586706,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Your Head As My Favourite Book Store",
+       "duration": 192,
+       "lrclibId": 35133427,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "out of nowhere",
+     "year": 2017,
+     "type": "ep",
+     "tracks": [
+      {
+       "title": "along with its consequences",
+       "duration": 102,
+       "lrclibId": 23285070,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "deeper into the depth",
+       "duration": 138,
+       "lrclibId": 23283533,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "levitate",
+       "duration": 90,
+       "lrclibId": 10147534,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "still a part of your home",
+       "duration": 160,
+       "lrclibId": 11012596,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "a pleasant surprise",
+     "year": 2018,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "hollow",
+       "duration": 198,
+       "lrclibId": 23582270,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "self-reflecting room",
+       "duration": 263,
+       "lrclibId": 23498433,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "it’s all my mistakes",
+     "year": 2019,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "it’s all my mistakes",
+       "duration": 381,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "reality/fantasy",
+     "year": 2020,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "escape me from reality",
+       "duration": 231,
+       "lrclibId": 16605297,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "capture me to fantasy",
+       "duration": 232,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "everything after",
+     "year": 2021,
+     "type": "compilation",
+     "tracks": [
+      {
+       "title": "along with its consequences",
+       "duration": 102,
+       "lrclibId": 23285070,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "deeper into the depth",
+       "duration": 138,
+       "lrclibId": 23283533,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "levitate",
+       "duration": 90,
+       "lrclibId": 10147534,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "still a part of your home",
+       "duration": 159,
+       "lrclibId": 11012596,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "hollow",
+       "duration": 197,
+       "lrclibId": 23582270,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "self-reflecting room",
+       "duration": 262,
+       "lrclibId": 23498433,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "it’s all my mistakes",
+       "duration": 381,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "escape me from reality",
+       "duration": 231,
+       "lrclibId": 16605297,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "capture me to fantasy",
+       "duration": 231,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Back When I Leaned My Back On Her Back",
+     "year": 2021,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Back When I Leaned My Back On Her Back",
+       "duration": 242,
+       "lrclibId": 11050301,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "(Stay Here) For a While",
+     "year": 2022,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "(Stay Here) For a While",
+       "duration": 221,
+       "lrclibId": 10382149,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Every Question I Withhold, Every Answer You Never Told",
+     "year": 2023,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Every Question I Withhold, Every Answer You Never Told",
+       "duration": 250,
+       "lrclibId": 10585384,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "The More I Try To Trace You Forthwith, The Less I Want To Know Where To Find You",
+     "year": 2023,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "The More I Try To Trace You Forthwith, The Less I Want To Know Where To Find You",
+       "duration": 231,
+       "lrclibId": 10074343,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "another night awake with you on my mind. (feat. Adeliesa)",
+     "year": 2023,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "another night awake with you on my mind. (feat. Adeliesa)",
+       "duration": 246,
+       "lrclibId": 31744532,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "SIMILAR",
+     "year": 2023,
+     "type": "album",
+     "tracks": [
+      {
+       "title": "back-when-i-leaned-my-back-on-her-back",
+       "duration": 242,
+       "lrclibId": 11050301,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "only if you weren’t so loud.",
+       "duration": 232,
+       "lrclibId": 11045881,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "KALA [feat. Mario Camarena]",
+       "duration": 200,
+       "lrclibId": 11737721,
+       "hasSync": false,
+       "instrumental": true
+      },
+      {
+       "title": "another night awake with you on my mind. [feat. Adeliesa]",
+       "duration": 246,
+       "lrclibId": 31744532,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "(stay here) for a while",
+       "duration": 219,
+       "lrclibId": 10382149,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "ANTARA",
+       "duration": 154,
+       "lrclibId": 10022429,
+       "hasSync": false,
+       "instrumental": true
+      },
+      {
+       "title": "destined (to fade)",
+       "duration": 168,
+       "lrclibId": 11047881,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "every question i withhold, every answer you never told",
+       "duration": 250,
+       "lrclibId": 10585384,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "MASA [feat. Reruntuh]",
+       "duration": 146,
+       "lrclibId": 12125423,
+       "hasSync": false,
+       "instrumental": true
+      },
+      {
+       "title": "the more i try to trace you forthwith, the less i want to know where to find you",
+       "duration": 231,
+       "lrclibId": 10074343,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "front-and-centre",
+       "duration": 320,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "stayhere(4AWHILE)+ant/ara",
+     "year": 2024,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "[stayhere(4AWHILE)] (White Chorus ver.)",
+       "duration": 220,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "ant/ara (Matter Mos ver.)",
+       "duration": 158,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "ka/la+ANOTHER:night.",
+     "year": 2025,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "ka/la (Littlefingers ver.)",
+       "duration": 200,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "^ANOTHER:night.a.w.y.o.m.m^ (Mardial ver.)",
+       "duration": 213,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "so:LOUD+MORE,less",
+     "year": 2025,
+     "type": "ep",
+     "tracks": [
+      {
+       "title": "^o.i.y.w.so:LOUD^ (Morgensoll ver.)",
+       "duration": 164,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "“THE_MORE,the_less” (Enola ver.)",
+       "duration": 725,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "DIFFERENT",
+     "year": 2025,
+     "type": "album",
+     "tracks": [
+      {
+       "title": "+B-3-X+ (Perunggu ver.)",
+       "duration": 222,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "^o.i.y.w.so:LOUD^ (Morgensoll ver.)",
+       "duration": 164,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "ka/la (Littlefingers ver.)",
+       "duration": 200,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "^ANOTHER:night.a.w.y.o.m.m^ (Mardial ver.)",
+       "duration": 213,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "[stayhere(4AWHILE)] (White Chorus ver.)",
+       "duration": 220,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "ant/ara (Matter Mos ver.)",
+       "duration": 158,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "[(DESTINED)2fade] (Individual Distortion ver.)",
+       "duration": 193,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "“every_q,EVERY_A” (In Inertia ver.)",
+       "duration": 314,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "ma/sa (Reruntuh + Gulf of Meru ver.)",
+       "duration": 265,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "“THE_MORE,the_less” (Enola ver.)",
+       "duration": 725,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "+F-&-C+ (Murphy Radio ver.)",
+       "duration": 256,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "++another.night.awake.with:YOMAN++ (Namoy Budaya ver.)",
+       "duration": 201,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "ascending faster than before - ACT I : The Beginning",
+     "year": 2025,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "ascending faster than before - ACT I : The Beginning",
+       "duration": 214,
+       "lrclibId": 30343449,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "to fathom the throes - ACT III : The End",
+     "year": 2026,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "to fathom the throes - ACT III : The End",
+       "duration": 212,
+       "lrclibId": 35769517,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "last here all alone - ACT III : The Return",
+     "year": 2026,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "last here all alone - ACT III : The Return",
+       "duration": 220,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "11",
+     "year": 2026,
+     "type": "album",
+     "tracks": [
+      {
+       "title": "aviate - OPENING CREDITS : The Prologue",
+       "duration": 204,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "far away from here - ACT I : The Setup",
+       "duration": 219,
+       "lrclibId": 38930735,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "ascending faster than before - ACT I : The Beginning",
+       "duration": 214,
+       "lrclibId": 30343449,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "turbulence - ACT I : The Departure",
+       "duration": 202,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "fear of what's beyond - ACT II : The Confrontation",
+       "duration": 240,
+       "lrclibId": 38590055,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "navigate - ACT II : The Middle (feat. Biru Baru)",
+       "duration": 141,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "the nocturnal white awaits - ACT II : The Initiation",
+       "duration": 189,
+       "lrclibId": 37775529,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "collision - ACT III : The Resolution",
+       "duration": 187,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "to fathom the throes - ACT III : The End",
+       "duration": 210,
+       "lrclibId": 35769517,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "last here all alone - ACT III : The Return",
+       "duration": 220,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "communicate - END CREDITS : The Cliffhanger",
+       "duration": 424,
+       "lrclibId": 38016257,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "ACT I - through ebb and flow / rises",
+     "year": 2026,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "through ebb and flow - ACT I : The Inciting Incident",
+       "duration": 216,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "rises - ACT I : The First Turning Point",
+       "duration": 176,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "ACT III - arises / up from the edge",
+     "year": 2026,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "arises - ACT III : The Climax",
+       "duration": 213,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "up from the edge - ACT III : The Falling Action",
+       "duration": 228,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "12",
+     "year": 2026,
+     "type": "album",
+     "tracks": []
+    }
+   ]
+  },
+  {
+   "slug": "beijing-connection",
+   "name": "Beijing Connection",
+   "albums": [
+    {
+     "title": "When This Is All over, Would You Remember My Name?",
+     "year": 2026,
+     "type": "ep",
+     "tracks": [
+      {
+       "title": "From a Long-Forgotten Time",
+       "duration": 123,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "Watching You Disappear into the Great Unknown",
+       "duration": 255,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "If You Are a Mistake, I'll Make It Twice",
+       "duration": 232,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "How Could I Know How to Fall out Love",
+       "duration": 201,
+       "lrclibId": 36770784,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "She Wrote the Ending Before We Spoke the Word",
+       "duration": 245,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "Aku Tidak Berencana Memilih Orang-Orang Yang Tidak Memilihku",
+       "duration": 191,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "You Are the Best Thing to Come out of the End of the World for Me",
+     "year": 2021,
+     "type": "ep",
+     "tracks": [
+      {
+       "title": "From Best Friends to Lovers, from Lovers to Strangers",
+       "duration": 217,
+       "lrclibId": 10403232,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "You Call Me Possessive, I Call It the Fear of Losing You",
+       "duration": 200,
+       "lrclibId": 13739454,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "It Is the Reality in Which We're Apart That Hurts (feat. Brandon Hilton)",
+       "duration": 192,
+       "lrclibId": 11841726,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "The Last Amazing Grass",
+       "duration": 209,
+       "lrclibId": 11827205,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "How Could I Know How to Fall out Love",
+     "year": 2026,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "How Could I Know How to Fall out Love",
+       "duration": 201,
+       "lrclibId": 36770784,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Watching You Disappear into the Great Unknown",
+     "year": 2026,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Watching You Disappear into the Great Unknown",
+       "duration": 255,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Titik",
+     "year": 2025,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Titik",
+       "duration": 223,
+       "lrclibId": 20164921,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "For Those of Us Who Try to Keep Remembering",
+     "year": 2024,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "For Those of Us Who Try to Keep Remembering",
+       "duration": 196,
+       "lrclibId": 17451127,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "This Ending Wasn't the One That I Wanted",
+     "year": 2024,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "This Ending Wasn't the One That I Wanted",
+       "duration": 171,
+       "lrclibId": 19707608,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "We Aren't Meant to Be Together Because You Want a Peace and I Want a Noise",
+     "year": 2022,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "We Aren't Meant to Be Together Because You Want a Peace and I Want a Noise (feat. wendra)",
+       "duration": 210,
+       "lrclibId": 33877803,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Nowadays, Burger Is Not My Favorite Food Anymore",
+     "year": 2021,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Nowadays, Burger Is Not My Favorite Food Anymore",
+       "duration": 208,
+       "lrclibId": 11766311,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "We Should've Left Our Hearts in the South Where They First Met",
+     "year": 2021,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "We Should've Left Our Hearts in the South Where They First Met",
+       "duration": 208,
+       "lrclibId": 12492243,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "enjoy-drink",
+   "name": "Enjoy Drink",
+   "albums": [
+    {
+     "title": "Berantakan",
+     "year": 2023,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Berantakan",
+       "duration": 206,
+       "lrclibId": 13412864,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Pemenangmu",
+     "year": 2023,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Pemenangmu",
+       "duration": 179,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Hey Anak Kecil",
+     "year": 2023,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Hey Anak Kecil",
+       "duration": 233,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Khayalan Sehat",
+     "year": 2023,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Khayalan Sehat",
+       "duration": 220,
+       "lrclibId": 12985534,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Ambigu",
+     "year": 2023,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Ambigu",
+       "duration": 208,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Yakinkan",
+     "year": 2024,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Yakinkan",
+       "duration": 218,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Hati Yang Tegar",
+     "year": 2024,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Hati Yang Tegar",
+       "duration": null,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Rachel (feat. Yansoy)",
+     "year": 2024,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Rachel (feat. Yansoy)",
+       "duration": 266,
+       "lrclibId": 29112337,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Rachel (Orchestral Bumper)",
+     "year": 2024,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Rachel (Orchestral Bumper)",
+       "duration": 85,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "was it goodbye?",
+     "year": 2025,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "was it goodbye?",
+       "duration": 253,
+       "lrclibId": 29112337,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Rachel",
+     "year": 2025,
+     "type": "album",
+     "tracks": [
+      {
+       "title": "pearls",
+       "duration": 101,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "mariana's fall",
+       "duration": 193,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "7",
+       "duration": 174,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      },
+      {
+       "title": "favorite jacket (feat. Nick Booth)",
+       "duration": 227,
+       "lrclibId": 35279579,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "was it goodbye?",
+       "duration": 253,
+       "lrclibId": 29112337,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Rachel (feat. Yansoy)",
+       "duration": 266,
+       "lrclibId": 29112337,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "liminal",
+       "duration": 106,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "Plumeria / Vivid Dream",
+     "year": 2025,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "Plumeria",
+       "duration": 208,
+       "lrclibId": 34642533,
+       "hasSync": true,
+       "instrumental": false
+      },
+      {
+       "title": "Vivid Dream",
+       "duration": 276,
+       "lrclibId": 34642533,
+       "hasSync": true,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "teenage blue (feat. Dev)",
+     "year": 2026,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "teenage blue (feat. Dev)",
+       "duration": 317,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    },
+    {
+     "title": "you losing the star",
+     "year": 2026,
+     "type": "single",
+     "tracks": [
+      {
+       "title": "you losing the star",
+       "duration": 270,
+       "lrclibId": null,
+       "hasSync": false,
+       "instrumental": false
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

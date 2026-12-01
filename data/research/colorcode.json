@@ -1,0 +1,93 @@
+{
+  "name": "COLORCODE",
+  "slug": "colorcode",
+  "sources": [
+    "https://colorrrcode.bandcamp.com/track/shiver",
+    "https://outtasightrecords.bandcamp.com/album/pain-that-i-buried-inside",
+    "https://outtasightrecords.bandcamp.com/album/check-my-sanity",
+    "https://greedydustrecords.bandcamp.com/album/where-the-sea-sleeps-all-is-gone",
+    "https://eclipsetimerecs.bandcamp.com/album/submerge-trauma-response",
+    "https://eclipsetimerecs.bandcamp.com/album/constant-change",
+    "https://genius.com/artists/Colorcode-id/albums",
+    "https://genius.com/albums/Colorcode-id/Constant-change",
+    "https://music.apple.com/sg/album/constant-change/6806188252",
+    "https://itunes.apple.com/lookup?id=1647335632&entity=album&limit=200&country=id",
+    "https://open.spotify.com/artist/0Yu8Me9Dyw0KYL0Gg1uWSA",
+    "https://www.deezer.com/artist/8930416"
+  ],
+  "albums": [
+    {
+      "title": "Shiver",
+      "year": 2022,
+      "type": "single",
+      "tracks": [
+        {"title": "Shiver", "duration": 145}
+      ]
+    },
+    {
+      "title": "Pain That I Buried Inside",
+      "year": 2023,
+      "type": "ep",
+      "tracks": [
+        {"title": "Shiver", "duration": 145},
+        {"title": "Burden", "duration": 144},
+        {"title": "Life Contract?", "duration": 105},
+        {"title": "Merra", "duration": 218}
+      ]
+    },
+    {
+      "title": "Collapsing Castle",
+      "year": 2023,
+      "type": "single",
+      "tracks": [
+        {"title": "Collapsing Castle", "duration": 174}
+      ]
+    },
+    {
+      "title": "Check My Sanity",
+      "year": 2024,
+      "type": "ep",
+      "tracks": [
+        {"title": "Losing Passion", "duration": 118},
+        {"title": "Dreamer", "duration": 74},
+        {"title": "Trapped in a Haze (feat. Shafa Ashfihani)", "duration": 193},
+        {"title": "Depart", "duration": 88}
+      ]
+    },
+    {
+      "title": "Where the Sea Sleeps // All Is Gone",
+      "year": 2025,
+      "type": "single",
+      "tracks": [
+        {"title": "Where the Sea Sleeps", "duration": 255},
+        {"title": "All Is Gone", "duration": 251}
+      ]
+    },
+    {
+      "title": "Submerge / Trauma Response",
+      "year": 2026,
+      "type": "single",
+      "tracks": [
+        {"title": "Submerge", "duration": 206},
+        {"title": "Trauma Response", "duration": 157}
+      ]
+    },
+    {
+      "title": "Constant Change",
+      "year": 2026,
+      "type": "album",
+      "tracks": [
+        {"title": "Submerge", "duration": 206},
+        {"title": "Spiritual Lament", "duration": 221},
+        {"title": "Seeing Blind", "duration": 219},
+        {"title": "Quiet & Still", "duration": 192},
+        {"title": "Sway (feat. Sekar Agny)", "duration": 248},
+        {"title": "Photograph: The Trees & You", "duration": 231},
+        {"title": "A Reprise", "duration": 117},
+        {"title": "Trauma Response", "duration": 157},
+        {"title": "Jinx", "duration": 262},
+        {"title": "Khusni", "duration": 212}
+      ]
+    }
+  ]
+}

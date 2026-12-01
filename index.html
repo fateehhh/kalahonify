@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KALAHANIFY</title>
+  <meta name="description" content="KALAHANIFY — satu device keluarin suara, device lain ikut lirik dan nimbrung antrean." />
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="backdrop" class="backdrop" aria-hidden="true">
+    <div class="backdrop-photo"></div>
+    <div class="backdrop-glow"></div>
+  </div>
+
+  <div class="app">
+    <aside id="sidebar" class="sidebar" aria-label="Band">
+      <button id="brandBtn" class="brand" type="button" title="Kembali ke home">
+        <img class="brand-icon" src="assets/icon.png" alt="" />
+        <strong>KALAHANIFY</strong>
+      </button>
+
+      <div class="searchwrap" role="search">
+        <span class="searchicon" aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Cari lagu…  ( / )"
+               autocomplete="off" spellcheck="false" aria-label="Cari lagu" />
+        <button id="clearSearch" class="iconbtn" type="button" title="Bersihkan" hidden>×</button>
+      </div>
+
+      <p id="sideLabel" class="side-label">Band</p>
+      <div id="bandList" class="band-list"></div>
+      <div id="searchResults" class="search-results" hidden></div>
+      <p class="side-foot">kalah mah kalah aja mas</p>
+
+    </aside>
+
+    <div id="scrim" class="scrim" hidden></div>
+
+    <main class="main">
+      <header class="topbar">
+        <button id="menuBtn" class="iconbtn menu-btn" type="button" title="Daftar band" aria-controls="sidebar" aria-expanded="true">
+          <span class="mb-bars" aria-hidden="true">☰</span>
+          <span class="mb-chev" aria-hidden="true">‹</span>
+        </button>
+        <button id="backBtn" class="iconbtn" type="button" title="Kembali" hidden>←</button>
+        <div class="np-meta">
+          <p class="np-band" id="lBand"></p>
+          <h1 id="lTitle">Pilih band</h1>
+          <p class="np-album" id="lAlbum"></p>
+        </div>
+        <div class="np-actions">
+          <button id="videoBtn" class="btn ghost" type="button" aria-pressed="false" title="Tampilkan/sembunyikan video" hidden>Video</button>
+          <div id="offsetCtl" class="offset-ctl" hidden>
+            <button id="offsetDown" class="offset-btn" type="button" title="Geser lirik lebih awal">−</button>
+            <button id="offsetLabel" class="offset-val" type="button" title="Reset offset">0.0s</button>
+            <button id="offsetUp" class="offset-btn" type="button" title="Geser lirik lebih lambat">+</button>
+          </div>
+          <button id="aiBtn" class="btn ghost" type="button" aria-pressed="false" title="Tanya AI soal lagu/sesi">AI</button>
+          <button id="sessionBtn" class="btn session" type="button">
+            <span class="dotlive"></span><span id="sessionBtnText">Sesi</span>
+          </button>
+          <div class="group">
+            <button id="fontDown" class="btn ghost" type="button" title="Perkecil huruf">A−</button>
+            <button id="fontUp" class="btn ghost" type="button" title="Perbesar huruf">A+</button>
+          </div>
+        </div>
+      </header>
+
+      <section class="stage">
+        <section id="homeView" class="home-view">
+          <div class="home-session">
+            <div class="home-session-copy">
+              <p class="eyebrow">Add friend to listen</p>
+              <h2>Sing along lintas device</h2>
+              <p class="muted">Satu device keluarin suara; teman ikut lirik &amp; bisa nimbrung antrean. Tanpa login.</p>
+            </div>
+            <div id="homeSessionActions" class="home-session-actions">
+              <input id="homeRoom" type="text" maxlength="5" placeholder="Kode sesi" autocomplete="off" spellcheck="false" />
+              <button id="homeJoinBtn" class="btn" type="button">Gabung</button>
+              <button id="homeHostBtn" class="btn primary" type="button">Jadi device utama</button>
+            </div>
+            <button id="homeManageBtn" class="btn" type="button" hidden>Kelola sesi</button>
+            <p id="homeSessionStatus" class="muted"></p>
+            <p id="homeSessionError" class="error-text" hidden></p>
+          </div>
+
+          <div class="home-bands-head">
+            <h2>Band</h2>
+            <span id="homeBandCount" class="muted"></span>
+          </div>
+          <div id="bandCards" class="band-cards"></div>
+        </section>
+
+        <section id="bandView" class="band-view" hidden>
+          <div class="band-hero">
+            <img id="bandPhoto" class="band-photo" alt="" />
+            <div class="band-hero-meta">
+              <p class="np-band">Artist</p>
+              <h1 id="bandName"></h1>
+              <p id="bandStats" class="band-stats"></p>
+            </div>
+          </div>
+          <div id="bandAlbums" class="band-albums"></div>
+        </section>
+
+        <section id="lyricsView" class="lyrics-view" hidden>
+          <div id="playerCard" class="player-card" data-provider="youtube" hidden>
+            <div class="player-frame">
+              <div id="ytHolder"></div>
+              <iframe id="bcPlayer" title="Pemutar Bandcamp" hidden
+                      allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+          </div>
+
+          <div class="lyrics-main">
+            <p id="lyricsStatus" class="lyrics-status"></p>
+            <div id="lyricsPane" class="lyrics-pane">
+              <div id="lyricsBody" class="lyrics-body"></div>
+            </div>
+          </div>
+        </section>
+
+        <aside id="queuePanel" class="queue-panel" hidden>
+          <header class="queue-head">
+            <h2>Antrean</h2>
+            <button id="queueClose" class="iconbtn" type="button" title="Tutup">×</button>
+          </header>
+          <div id="queueNow" class="queue-now"></div>
+          <ol id="queueList" class="queue-list"></ol>
+          <footer class="queue-foot">
+            <label class="switch">
+              <input id="autoplayToggle" type="checkbox" checked />
+              <span>Autoplay</span>
+            </label>
+            <p id="queueHint" class="muted"></p>
+          </footer>
+        </aside>
+
+        <aside id="chordPanel" class="queue-panel chord-panel" hidden>
+          <header class="queue-head">
+            <h2>Chord</h2>
+            <button id="chordClose" class="iconbtn" type="button" title="Tutup">×</button>
+          </header>
+          <div id="chordNow" class="chord-now" hidden>
+            <span class="chord-now-label">Chord baris aktif</span>
+            <span id="chordNowChips"></span>
+          </div>
+          <div id="chordBody" class="chord-body"></div>
+        </aside>
+
+        <aside id="aiPanel" class="ai-panel" hidden aria-label="Asisten AI">
+          <header class="queue-head">
+            <h2>AI · KALAHANIFY</h2>
+            <button id="aiKeyBtn" class="ai-keybtn" type="button" title="Hapus API key dari browser ini" hidden>Ganti key</button>
+            <button id="aiClose" class="iconbtn" type="button" title="Tutup">×</button>
+          </header>
+          <div id="aiChips" class="ai-chips">
+            <button class="ai-chip" type="button">Lagu ini tentang apa?</button>
+            <button class="ai-chip" type="button">Rekomendasi buat sesi</button>
+            <button class="ai-chip" type="button">Terjemahkan lirik aktif</button>
+            <button class="ai-chip" type="button">Pilih 3 lagu yang ada chordnya</button>
+          </div>
+          <div id="aiMessages" class="ai-messages" aria-live="polite"></div>
+          <form id="aiForm" class="ai-form">
+            <input id="aiInput" type="text" placeholder="Tanya soal lagu atau sesi..." autocomplete="off" spellcheck="false" aria-label="Pesan untuk AI" />
+            <button id="aiSend" class="btn primary" type="submit">Kirim</button>
+          </form>
+          <p class="ai-foot">AI oleh Google Gemini · key disimpan di browser ini</p>
+        </aside>
+      </section>
+
+      <div id="transport" class="transport" hidden>
+        <div class="np-strip" id="npStrip">
+          <span class="np-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="np-band" id="npBand"></span>
+          <span class="np-title" id="npTitle"></span>
+        </div>
+        <div class="t-left">
+          <button id="shuffleBtn" class="iconbtn" type="button" aria-pressed="false" title="Shuffle">⇄</button>
+          <button id="prevBtn" class="iconbtn" type="button" title="Lagu sebelumnya (←)">⏮</button>
+          <button id="playBtn" class="play" type="button" aria-label="Putar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path id="playIcon" d="M8 5.5v13l11-6.5z" /></svg>
+          </button>
+          <button id="nextBtn" class="iconbtn" type="button" title="Lagu berikutnya (→)">⏭</button>
+          <div class="skip-group">
+            <button id="back5" class="skip" type="button" title="Mundur 5 detik">−5s</button>
+            <button id="fwd5" class="skip" type="button" title="Maju 5 detik">+5s</button>
+          </div>
+        </div>
+
+        <div class="t-seek">
+          <span class="time" id="curTime">0:00</span>
+          <div class="seek" id="seek" role="slider" aria-label="Geser waktu" tabindex="0">
+            <div class="seek-fill" id="seekFill"></div>
+            <div class="seek-knob" id="seekKnob"></div>
+          </div>
+          <span class="time" id="durTime">0:00</span>
+        </div>
+
+        <div class="t-right">
+          <button id="queueBtn" class="btn ghost" type="button" title="Antrean">Antrean <span id="queueCount" class="count">0</span></button>
+          <button id="chordBtn" class="btn ghost" type="button" title="Chord belum tersedia" aria-pressed="false" disabled>Chord</button>
+          <div class="volume" id="volumeWrap">
+            <button id="muteBtn" class="iconbtn small" type="button" title="Bisu">♫</button>
+            <input id="volume" class="vol" type="range" min="0" max="100" value="100" aria-label="Volume" />
+          </div>
+          <button id="followBtn" class="btn ghost follow" type="button" aria-pressed="true" title="Ikuti lirik otomatis">
+            <span class="dotlive"></span> Ikuti
+          </button>
+          <button id="lyricsBtn" class="btn ghost" type="button" hidden>Lirik</button>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="sessionDialog" class="dialog">
+    <button id="dialogClose" class="dialog-close" type="button" aria-label="Tutup">×</button>
+
+    <div id="sessionIdle">
+      <h2>Sesi bareng</h2>
+      <p class="muted">Satu device memutar suara; device lain ikut lirik dan bisa menambah lagu ke antrean.</p>
+      <button id="hostBtn" class="btn primary wide" type="button">Jadi device utama (keluarin suara)</button>
+      <div class="join-row">
+        <input id="roomInput" type="text" maxlength="5" placeholder="Kode sesi (5 huruf)" autocomplete="off" spellcheck="false" />
+        <button id="joinBtn" class="btn" type="button">Gabung</button>
+      </div>
+      <p id="sessionError" class="error-text" hidden></p>
+    </div>
+
+    <div id="sessionHost" hidden>
+      <h2>Device utama</h2>
+      <p class="muted">Suara keluar dari device ini. Bagikan kode ke teman.</p>
+      <div class="room-code" id="roomCode">—</div>
+      <div class="session-actions">
+        <button id="copyLinkBtn" class="btn" type="button">Salin link</button>
+        <button id="endSessionBtn" class="btn danger" type="button">Akhiri sesi</button>
+      </div>
+      <p id="hostStatus" class="muted">Menunggu teman…</p>
+    </div>
+
+    <div id="sessionGuest" hidden>
+      <h2>Mode pendengar</h2>
+      <p class="muted">Lirik mengikuti device utama. Kamu bisa menambah lagu ke antrean.</p>
+      <div class="room-code" id="guestCode">—</div>
+      <p id="guestStatus" class="muted">Menghubungkan…</p>
+      <button id="leaveSessionBtn" class="btn danger" type="button">Keluar sesi</button>
+    </div>
+  </dialog>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
